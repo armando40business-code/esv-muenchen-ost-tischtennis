@@ -46,9 +46,10 @@ Unter den Feldern steht ein kurzer Hilfetext. Er sagt auch, was passiert, wenn d
 4. **Save**.
 
 ## Nächste Spiele (läuft von selbst)
-Auf der Startseite steht die Tabelle **Die nächsten Spiele**. Die Termine holt die Website jeden Morgen selbst vom
-Bayerischen Tischtennis-Verband (click-TT) – du musst nichts eintragen. Verlegt der Staffelleiter ein Spiel, steht der
-neue Termin spätestens am nächsten Morgen auf der Seite. Im Abschnitt **Nächste Spiele (automatisch)** kannst du nur
+Auf der Startseite steht die Tabelle **Die nächsten Spiele**. Die Termine holt die Website zweimal am Tag (morgens und
+nachmittags) selbst vom Bayerischen Tischtennis-Verband (click-TT) – du musst nichts eintragen. Verlegt der Staffelleiter
+ein Spiel, steht der neue Termin spätestens nach einem halben Tag auf der Seite. Klappt der Abruf mehrere Tage nicht,
+verschwindet die Tabelle und es steht nur der Link zum Verband da – falsche Termine zeigt die Seite nie. Im Abschnitt **Nächste Spiele (automatisch)** kannst du nur
 Überschrift, Text und die Zahl der gezeigten Spiele ändern. Stimmt ein Termin nicht, muss er in click-TT korrigiert werden.
 
 ## Neuen Abschnitt oder neue Seite anlegen

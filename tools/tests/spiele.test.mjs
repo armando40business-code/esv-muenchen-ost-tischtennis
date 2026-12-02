@@ -58,7 +58,7 @@ test('nur kommende Spiele ohne Ergebnis, sortiert, begrenzt', () => {
 });
 
 test('Baustein: Tabelle, Stand und Link; ohne Daten nur Satz und Link', () => {
-  const ctx = { ft: (h) => h || '', hinweis: () => {}, heute: '2026-12-02' };
+  const ctx = { ft: (h) => h || '', hinweis: () => {}, warn: () => {}, heute: '2026-12-02', jetzt: '2026-12-02T12:00:00Z' };
   const daten = { abgerufen: '2026-12-02T05:15:00Z', spiele: [{ datum: '2026-12-05', zeit: '15:30', verlegt: true, heim: 'ESV München-Ost', gast: 'SpVgg Thalkirchen V', liga: 'BOL E', ergebnis: '' }] };
   const html = naechsteSpiele({ ueberschrift: 'Die nächsten Spiele' }, { ...ctx, spiele: daten });
   assert.match(html, /Sa 05\.12\./);
@@ -69,7 +69,22 @@ test('Baustein: Tabelle, Stand und Link; ohne Daten nur Satz und Link', () => {
   assert.match(html, /Stand: 02\.12\.2026, 06:15 Uhr/);
   assert.match(html, /clubMeetings\?club=20725/);
   const leer = naechsteSpiele({}, { ...ctx, spiele: null });
-  assert.match(leer, /Gerade stehen keine Spiele an\./);
+  assert.match(leer, /stehen beim Bayerischen Tischtennis-Verband/);
+  const keine = naechsteSpiele({}, { ...ctx, spiele: { ...daten, spiele: [] } });
+  assert.match(keine, /Gerade stehen keine Spiele an\./);
   assert.doesNotMatch(leer, /<table/);
   assert.match(leer, /Alle Termine beim Verband/);
+});
+
+test('veraltete Termine werden nie gezeigt, nur Satz und Link', () => {
+  const warnungen = [];
+  const ctx = { ft: (h) => h || '', hinweis: () => {}, warn: (m) => warnungen.push(m), heute: '2026-12-02' };
+  const daten = { abgerufen: '2026-11-25T05:15:00Z', spiele: [{ datum: '2026-12-05', zeit: '15:30', heim: 'ESV München-Ost', gast: 'X', liga: 'BOL E', ergebnis: '' }] };
+  const alt = naechsteSpiele({}, { ...ctx, spiele: daten, jetzt: '2026-12-02T08:00:00Z' });
+  assert.doesNotMatch(alt, /<table/);
+  assert.doesNotMatch(alt, /Stand:/);
+  assert.match(alt, /stehen beim Bayerischen Tischtennis-Verband/);
+  assert.equal(warnungen.length, 1);
+  const frisch = naechsteSpiele({}, { ...ctx, spiele: { ...daten, abgerufen: '2026-11-29T09:00:00Z' }, jetzt: '2026-12-02T08:00:00Z' });
+  assert.match(frisch, /<table/);
 });

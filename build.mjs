@@ -210,6 +210,7 @@ async function main() {
   const basis = {
     wurzel: WURZEL, einst, technik, basisUrl, leser, turniere, menue, spiele,
     heute: process.env.SPIELE_HEUTE || undefined, // nur für Tests: festes Datum JJJJ-MM-TT
+    jetzt: process.env.SPIELE_JETZT || undefined, // nur für Tests: fester Zeitpunkt (ISO)
     startTitel: index ? txt(index.daten.menue_titel) : 'Start',
     designCss: designCss(einst.design, (m) => warn(`[Design] ${m}`)),
     dateiPfad,

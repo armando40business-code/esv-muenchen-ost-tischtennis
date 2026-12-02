@@ -91,7 +91,14 @@ Automatisch: `.github/workflows/veroeffentlichen.yml`.
 - Zusätzlich **nur bei Push auf `main`** (also auch bei jeder Speicherung in Pages CMS) und bei manuellem Start
   (GitHub → Actions → "Veröffentlichen" → "Run workflow", Zweig `main`):
   `wrangler pages deploy _site --project-name=esv-tischtennis --branch=main` (Wrangler fest auf 4.164.0 gepinnt).
-- **Täglich 04:15 UTC** (Zeitplan, nur auf `main`): neu bauen und veröffentlichen, damit „Nächste Spiele“ aktuell ist.
+- **Zweimal täglich, 04:15 und 15:15 UTC** (Zeitplan, nur auf `main`): neu bauen und veröffentlichen, damit
+  „Nächste Spiele“ aktuell ist. Absicherung, dass das so bleibt:
+  - Geänderte Termine schreibt der Lauf als `daten/spiele.json` zurück ins Repository (unveränderte spätestens alle
+    20 Tage) – so bleibt das Repository aktiv und GitHub schaltet den Zeitplan nicht nach 60 Tagen Inaktivität ab.
+  - `tools/spiele-pruefen.mjs`: Ist der letzte erfolgreiche Abruf älter als 36 Stunden, wird der Lauf rot und GitHub
+    schickt eine E-Mail (nach dem Veröffentlichen – Pflege-Änderungen gehen also trotzdem online).
+  - Die Website selbst zeigt Termine, die älter als 4 Tage sind, nicht mehr an, sondern nur den Link zum Verband:
+    lieber keine Termine als falsche.
 - Vor jedem Bau holt `node tools/spiele-holen.mjs` die Spieltermine von click-TT (Verein 20725, nächste 60 Tage)
   nach `daten/spiele.json`. Scheitert der Abruf oder sieht die Seite anders aus, bleibt die Datei aus dem Repository
   (letzter Stand) und der Lauf geht weiter. Die Datei im Repository ist nur der Rückfall – nicht von Hand pflegen.

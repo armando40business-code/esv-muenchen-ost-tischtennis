@@ -338,8 +338,8 @@ Bilderraster. Felder: `_block`, `hintergrund`, `anker`, `kicker`, `ueberschrift`
 Die anstehenden Punktspiele aller ESV-Mannschaften als Tabelle (Datum, Uhrzeit, Mannschaft, Heim/Auswärts,
 Gegner, Liga). Die Termine kommen nicht aus dem CMS, sondern aus `daten/spiele.json`; die schreibt
 `node tools/spiele-holen.mjs` aus der Seite „Spielbetrieb und Ergebnisse“ des Vereins bei click-TT
-(Bayerischer Tischtennis-Verband, Verein 20725, nächste 60 Tage). Der Veröffentlichen-Workflow ruft das jeden
-Morgen und vor jedem Bau auf. Schlägt der Abruf fehl, bleibt der letzte Stand; gezeigt werden immer nur Spiele
+(Bayerischer Tischtennis-Verband, Verein 20725, nächste 60 Tage). Der Veröffentlichen-Workflow ruft das zweimal
+täglich und vor jedem Bau auf. Termine, deren Abruf älter als 4 Tage ist, werden nicht gezeigt (nur Satz und Link). Schlägt der Abruf fehl, bleibt der letzte Stand; gezeigt werden immer nur Spiele
 ab heute (Berliner Zeit) ohne Ergebnis. Felder: `_block`, `hintergrund`, `anker`, `kicker`, `ueberschrift` und:
 
 | Feld | Art | Bedeutung | Standard |

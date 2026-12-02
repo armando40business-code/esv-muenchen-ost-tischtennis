@@ -3,7 +3,10 @@
 # - Bei JEDEM Push und bei Pull Requests: Seite bauen (node build.mjs) und die Leser-Tests laufen lassen.
 # - Nur bei einem Push auf "main" (also auch bei jeder Speicherung in Pages CMS) und bei manuellem Start
 #   des Workflows auf "main": zusätzlich nach Cloudflare Pages veröffentlichen.
-# - Jeden Morgen (05:15 Uhr Winterzeit, 06:15 Sommerzeit) baut der Workflow neu, damit die Spieltermine aktuell sind.
+# - Zweimal täglich (05:15 und 16:15 Uhr Winterzeit) baut der Workflow neu, damit die Spieltermine aktuell sind.
+#   Geänderte Termine werden als daten/spiele.json ins Repository geschrieben (Rückfall + Aktivität, damit GitHub
+#   den Zeitplan nicht nach 60 Tagen ohne Aktivität abschaltet). Sind die Termine älter als 36 Stunden, wird der
+#   Lauf rot (E-Mail von GitHub) – erst NACH dem Veröffentlichen, Pflege-Änderungen gehen also immer online.
 # - Schlägt der Bau oder ein Test fehl, kommt der Veröffentlichen-Schritt nie dran – die alte Fassung bleibt online.
 # - Einrichtung der Geheimnisse (Secrets): README.md, Abschnitt "Einrichtung".
 
@@ -13,9 +16,11 @@ on:
   push:
   pull_request:
   workflow_dispatch:
-  # Täglich neu bauen, damit „Nächste Spiele“ aktuell ist (GitHub startet das nur auf dem Hauptzweig main).
+  # Zweimal täglich neu bauen, damit „Nächste Spiele“ aktuell ist (GitHub startet das nur auf dem Hauptzweig main).
+  # Zwei Zeiten, weil GitHub einzelne Zeitplan-Läufe bei hoher Last verzögert oder auslässt.
   schedule:
     - cron: "15 4 * * *"
+    - cron: "15 15 * * *"
 
 # Minimale Rechte: Der Workflow darf den Code nur lesen. Veröffentlicht wird über den Cloudflare-Zugang (Secrets).
 permissions:
@@ -34,6 +39,9 @@ jobs:
     name: Bauen, testen, veröffentlichen
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    # Schreibrecht nur, um geänderte Spieltermine (daten/spiele.json) zurückzuschreiben.
+    permissions:
+      contents: write
     steps:
       - name: Code holen
         uses: actions/checkout@v7
@@ -101,3 +109,34 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: npx --yes wrangler@4.164.0 pages deploy _site --project-name=esv-tischtennis --branch=main
+
+      # Geänderte Spieltermine ins Repository schreiben. Unveränderte Termine nur alle 20 Tage, damit die
+      # Versionsgeschichte nicht volläuft, GitHub den Zeitplan aber nie wegen Inaktivität abschaltet.
+      # Commits mit dem GITHUB_TOKEN starten keinen neuen Lauf. Scheitert das Schreiben, ist das nur eine Warnung.
+      - name: Spieltermine im Repository sichern
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event_name == 'schedule')
+        continue-on-error: true
+        run: |
+          test -f daten/spiele.json || exit 0
+          neu=$(node -e "const d=require('./daten/spiele.json');console.log(JSON.stringify(d.spiele))")
+          alt=$(git show HEAD:daten/spiele.json 2>/dev/null | node -e "let s='';process.stdin.on('data',c=>s+=c).on('end',()=>{try{console.log(JSON.stringify(JSON.parse(s).spiele))}catch{console.log('')}})")
+          letzter=$(git log -1 --format=%ct -- daten/spiele.json 2>/dev/null || echo 0)
+          alter_tage=$(( ( $(date +%s) - ${letzter:-0} ) / 86400 ))
+          if [ "$neu" = "$alt" ] && [ "$alter_tage" -lt 20 ]; then
+            echo "Spieltermine unverändert (letzte Sicherung vor $alter_tage Tagen) – nichts zu schreiben."
+            exit 0
+          fi
+          git config user.name "Website-Automatik"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add daten/spiele.json
+          git commit -m "Spieltermine aktualisiert (automatisch)" || exit 0
+          for versuch in 1 2 3; do
+            git pull --rebase --quiet origin main && git push --quiet origin HEAD:main && exit 0
+            sleep 5
+          done
+          echo "::warning title=Spieltermine::Konnte daten/spiele.json nicht ins Repository schreiben – die Website ist trotzdem aktuell."
+
+      # Alarm: drei Läufe in Folge ohne erfolgreichen Abruf -> Lauf rot, GitHub schickt eine E-Mail.
+      - name: Aktualität der Spieltermine prüfen
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event_name == 'schedule')
+        run: node tools/spiele-pruefen.mjs --max-stunden 36
