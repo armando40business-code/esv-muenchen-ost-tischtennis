@@ -3,6 +3,7 @@
 # - Bei JEDEM Push und bei Pull Requests: Seite bauen (node build.mjs) und die Leser-Tests laufen lassen.
 # - Nur bei einem Push auf "main" (also auch bei jeder Speicherung in Pages CMS) und bei manuellem Start
 #   des Workflows auf "main": zusätzlich nach Cloudflare Pages veröffentlichen.
+# - Jeden Morgen (05:15 Uhr Winterzeit, 06:15 Sommerzeit) baut der Workflow neu, damit die Spieltermine aktuell sind.
 # - Schlägt der Bau oder ein Test fehl, kommt der Veröffentlichen-Schritt nie dran – die alte Fassung bleibt online.
 # - Einrichtung der Geheimnisse (Secrets): README.md, Abschnitt "Einrichtung".
 
@@ -12,6 +13,9 @@ on:
   push:
   pull_request:
   workflow_dispatch:
+  # Täglich neu bauen, damit „Nächste Spiele“ aktuell ist (GitHub startet das nur auf dem Hauptzweig main).
+  schedule:
+    - cron: "15 4 * * *"
 
 # Minimale Rechte: Der Workflow darf den Code nur lesen. Veröffentlicht wird über den Cloudflare-Zugang (Secrets).
 permissions:
@@ -38,6 +42,11 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: 24
+
+      # Spieltermine vom Bayerischen Tischtennis-Verband holen. Klappt das nicht, bleibt daten/spiele.json
+      # aus dem Repository (letzter Stand); das Skript endet immer mit Code 0.
+      - name: Spieltermine holen
+        run: node tools/spiele-holen.mjs
 
       - name: Seite bauen
         run: node build.mjs
@@ -74,9 +83,9 @@ jobs:
       - name: Leser-Tests (Excel/CSV)
         run: node --test "tools/tests/**/*.test.mjs"
 
-      # Ab hier nur noch auf "main" (Push oder manueller Start).
+      # Ab hier nur noch auf "main" (Push, manueller Start oder täglicher Lauf).
       - name: Zugangsdaten für Cloudflare prüfen
-        if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event_name == 'schedule')
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -87,7 +96,7 @@ jobs:
           fi
 
       - name: Nach Cloudflare Pages veröffentlichen
-        if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event_name == 'schedule')
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

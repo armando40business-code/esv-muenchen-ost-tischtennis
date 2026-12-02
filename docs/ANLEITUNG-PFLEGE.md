@@ -45,6 +45,12 @@ Unter den Feldern steht ein kurzer Hilfetext. Er sagt auch, was passiert, wenn d
    **Aus Excel eingefügt** einfügen. Wenn beides ausgefüllt ist, gilt die Datei.
 4. **Save**.
 
+## Nächste Spiele (läuft von selbst)
+Auf der Startseite steht die Tabelle **Die nächsten Spiele**. Die Termine holt die Website jeden Morgen selbst vom
+Bayerischen Tischtennis-Verband (click-TT) – du musst nichts eintragen. Verlegt der Staffelleiter ein Spiel, steht der
+neue Termin spätestens am nächsten Morgen auf der Seite. Im Abschnitt **Nächste Spiele (automatisch)** kannst du nur
+Überschrift, Text und die Zahl der gezeigten Spiele ändern. Stimmt ein Termin nicht, muss er in click-TT korrigiert werden.
+
 ## Neuen Abschnitt oder neue Seite anlegen
 - **Neuer Abschnitt:** Seite öffnen → **Abschnitte der Seite** → **Add an item** → die Art wählen, zum Beispiel
   **Freier Text**, **Karten**, **Tabelle (Excel)** oder **Bilder**. Mit dem Griff links schiebst du ihn an die richtige Stelle.

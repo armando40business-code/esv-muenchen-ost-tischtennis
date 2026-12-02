@@ -172,6 +172,14 @@
       ]
     },
     {
+      "_block": "naechste_spiele",
+      "hintergrund": "abgesetzt",
+      "kicker": "Spielplan",
+      "ueberschrift": "Die nächsten Spiele",
+      "text": "<p></p>",
+      "anzahl": "8"
+    },
+    {
       "_block": "text_mit_kasten",
       "hintergrund": "normal",
       "kicker": "Mitmachen",

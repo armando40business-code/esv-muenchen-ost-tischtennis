@@ -834,6 +834,29 @@ components:
               - { name: beschreibung, label: "Beschreibung des Bildes", type: string, description: "Ein kurzer Satz für Menschen, die das Bild nicht sehen können. Leer = keine." }
               - { name: unterschrift, label: "Sichtbare Bildunterschrift", type: string, description: "Steht unter dem Bild. Leer = keine Unterschrift." }
 
+      # 13 ------------------------------------------------------------------------------------
+      - name: naechste_spiele
+        label: "Nächste Spiele (automatisch)"
+        description: "Die anstehenden Punktspiele aller ESV-Mannschaften. Die Termine holt die Website jeden Morgen selbst vom Bayerischen Tischtennis-Verband – hier nichts eintragen."
+        fields:
+          - { name: hintergrund, component: hintergrund }
+          - { name: anker, component: anker }
+          - { name: kicker, component: kicker }
+          - { name: ueberschrift, component: ueberschrift }
+          - { name: text, component: fliesstext, label: "Text über der Tabelle", description: "Leer = kein Text." }
+          - name: anzahl
+            label: "Wie viele Spiele zeigen"
+            type: select
+            default: "8"
+            options:
+              values:
+                - { value: "5", label: "5 Spiele" }
+                - { value: "8", label: "8 Spiele" }
+                - { value: "12", label: "12 Spiele" }
+                - { value: "20", label: "20 Spiele" }
+          - { name: leer_text, label: "Satz, wenn keine Spiele anstehen", type: string, description: "Leer = „Gerade stehen keine Spiele an.“" }
+          - { name: link_text, label: "Text des Links zum Verband", type: string, description: "Leer = „Alle Termine beim Verband →“." }
+
 # ---------------------------------------------------------------------------------------------
 # Einstellungen der Oberfläche
 #  - hide: die Seite "Konfiguration" (diese Datei) wird im CMS ausgeblendet – Heinz kann sie

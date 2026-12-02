@@ -91,6 +91,10 @@ Automatisch: `.github/workflows/veroeffentlichen.yml`.
 - Zusätzlich **nur bei Push auf `main`** (also auch bei jeder Speicherung in Pages CMS) und bei manuellem Start
   (GitHub → Actions → "Veröffentlichen" → "Run workflow", Zweig `main`):
   `wrangler pages deploy _site --project-name=esv-tischtennis --branch=main` (Wrangler fest auf 4.164.0 gepinnt).
+- **Täglich 04:15 UTC** (Zeitplan, nur auf `main`): neu bauen und veröffentlichen, damit „Nächste Spiele“ aktuell ist.
+- Vor jedem Bau holt `node tools/spiele-holen.mjs` die Spieltermine von click-TT (Verein 20725, nächste 60 Tage)
+  nach `daten/spiele.json`. Scheitert der Abruf oder sieht die Seite anders aus, bleibt die Datei aus dem Repository
+  (letzter Stand) und der Lauf geht weiter. Die Datei im Repository ist nur der Rückfall – nicht von Hand pflegen.
 - Schlägt Bau oder Test fehl, wird nichts veröffentlicht; die alte Fassung bleibt online.
 - Warnungen des Baus (z. B. fehlendes Bild – die Seite geht trotzdem online) stehen in der Zusammenfassung des Laufs
   und als gelbe Warnung-Anmerkung (Quelle: `bau-warnungen.txt`).

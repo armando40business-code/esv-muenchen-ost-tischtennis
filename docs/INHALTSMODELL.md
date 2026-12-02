@@ -334,6 +334,23 @@ Bilderraster. Felder: `_block`, `hintergrund`, `anker`, `kicker`, `ueberschrift`
 | `bilder[].beschreibung` | Text | Alternativtext (für Screenreader/Google) | – |
 | `bilder[].unterschrift` | Text | sichtbare Bildunterschrift | – |
 
+### 13. `naechste_spiele`
+Die anstehenden Punktspiele aller ESV-Mannschaften als Tabelle (Datum, Uhrzeit, Mannschaft, Heim/Auswärts,
+Gegner, Liga). Die Termine kommen nicht aus dem CMS, sondern aus `daten/spiele.json`; die schreibt
+`node tools/spiele-holen.mjs` aus der Seite „Spielbetrieb und Ergebnisse“ des Vereins bei click-TT
+(Bayerischer Tischtennis-Verband, Verein 20725, nächste 60 Tage). Der Veröffentlichen-Workflow ruft das jeden
+Morgen und vor jedem Bau auf. Schlägt der Abruf fehl, bleibt der letzte Stand; gezeigt werden immer nur Spiele
+ab heute (Berliner Zeit) ohne Ergebnis. Felder: `_block`, `hintergrund`, `anker`, `kicker`, `ueberschrift` und:
+
+| Feld | Art | Bedeutung | Standard |
+|---|---|---|---|
+| `text` | Fließtext | Text über der Tabelle | – |
+| `anzahl` | Auswahl: `5`, `8`, `12`, `20` | höchstens so viele Spiele | `8` |
+| `leer_text` | Text | Satz, wenn keine Spiele anstehen | „Gerade stehen keine Spiele an.“ |
+| `link_text` | Text | Text des Links zur Terminliste beim Verband | „Alle Termine beim Verband →“ |
+
+Unter der Tabelle stehen der Abrufzeitpunkt („Stand: …“) und der Link zur vollständigen Terminliste.
+
 ---
 
 ## Turnierdaten

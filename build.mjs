@@ -195,6 +195,8 @@ async function main() {
     if (d && typeof d === 'object') turniere[t] = d;
   }
   const seiten = seitenLaden();
+  // Spieltermine (schreibt tools/spiele-holen.mjs); fehlt die Datei, zeigt der Baustein nur den Link
+  const spiele = leseJson(join(WURZEL, 'daten', 'spiele.json'));
 
   // Menü: feste Einträge + weitere Seiten mit im_menue
   const menue = liste(einst.menue).map(obj);
@@ -206,7 +208,8 @@ async function main() {
   const index = seiten.find((s) => s.name === 'index');
 
   const basis = {
-    wurzel: WURZEL, einst, technik, basisUrl, leser, turniere, menue,
+    wurzel: WURZEL, einst, technik, basisUrl, leser, turniere, menue, spiele,
+    heute: process.env.SPIELE_HEUTE || undefined, // nur für Tests: festes Datum JJJJ-MM-TT
     startTitel: index ? txt(index.daten.menue_titel) : 'Start',
     designCss: designCss(einst.design, (m) => warn(`[Design] ${m}`)),
     dateiPfad,
