@@ -172,6 +172,21 @@ Einmalig, damit Pages CMS und die automatische Veröffentlichung funktionieren.
 
 Die Konfigurationsseite von Pages CMS ist ausgeblendet (`settings.hide: true`); `.pages.yml` wird nur im Repository bearbeitet.
 
+### Wächter für die Spieltermine (empfohlen, kostenlos, ohne PC)
+
+Damit jemand Bescheid bekommt, falls die automatische Aktualisierung einmal stehen bleibt – auch wenn GitHub den
+Zeitplan still aussetzt (dafür verschickt GitHub selbst keine Meldung):
+
+1. Bei https://healthchecks.io ein kostenloses Konto anlegen – mit der E-Mail-Adresse, die gewarnt werden soll
+   (Abteilung bzw. Betreuer der Website).
+2. „Add Check“: Name „ESV Website Spieltermine“, **Period 1 day**, **Grace 1 day**. Die angezeigte Adresse
+   (`https://hc-ping.com/…`) kopieren.
+3. Im GitHub-Repository: Settings → Secrets and variables → Actions → New repository secret,
+   Name `WAECHTER_URL`, Wert = diese Adresse.
+
+Danach meldet sich jeder erfolgreiche Lauf dort. Kommt zwei Tage lang keine Meldung oder meldet der Lauf einen Fehler,
+schickt healthchecks.io eine E-Mail. Ohne das Geheimnis wird der Schritt einfach übersprungen.
+
 ## Rechtliches
 
 - Impressum mit echten Registerdaten (AG München, VR 4843) und Vorstand.

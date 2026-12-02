@@ -140,3 +140,25 @@ jobs:
       - name: Aktualität der Spieltermine prüfen
         if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event_name == 'schedule')
         run: node tools/spiele-pruefen.mjs --max-stunden 36
+
+      # Externer Wächter (Totmann-Schalter), unabhängig von GitHub und von jedem PC: Nach jedem erfolgreichen Lauf
+      # mit aktuellen Spielterminen meldet sich der Workflow bei healthchecks.io. Bleibt diese Meldung aus – weil der
+      # Zeitplan ausgesetzt, abgeschaltet oder der Abruf kaputt ist – schickt healthchecks.io selbst eine E-Mail.
+      # Einrichtung: README.md, Abschnitt Einrichtung (Geheimnis WAECHTER_URL). Ohne das Geheimnis passiert hier nichts.
+      - name: Wächter melden – alles in Ordnung
+        if: success() && github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event_name == 'schedule')
+        continue-on-error: true
+        env:
+          WAECHTER_URL: ${{ secrets.WAECHTER_URL }}
+        run: |
+          if [ -z "$WAECHTER_URL" ]; then echo "Kein Wächter eingerichtet (Geheimnis WAECHTER_URL fehlt) – übersprungen."; exit 0; fi
+          curl -fsS -m 10 --retry 3 -o /dev/null "$WAECHTER_URL" && echo "Wächter gemeldet."
+
+      - name: Wächter melden – Fehler
+        if: failure() && github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event_name == 'schedule')
+        continue-on-error: true
+        env:
+          WAECHTER_URL: ${{ secrets.WAECHTER_URL }}
+        run: |
+          if [ -z "$WAECHTER_URL" ]; then exit 0; fi
+          curl -fsS -m 10 --retry 3 -o /dev/null "$WAECHTER_URL/fail" && echo "Fehler an den Wächter gemeldet."
