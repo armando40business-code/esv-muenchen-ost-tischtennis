@@ -132,6 +132,9 @@ kleines `<style>` mit überschriebenen CSS-Variablen. Ungültige Werte → Stand
 | `kopf.fakten[].nach` | Text | Text nach dem fetten Teil |
 | `kopf.bild` | Bildpfad | Hintergrundbild |
 | `kopf.bild_beschreibung` | Text | Beschreibung des Hintergrundbilds (für Screenreader) |
+| `kopf.karte.inhalt` | Auswahl: `spiele`, `hand` | `spiele` = die nächsten Spiele aus `daten/spiele.json` (wie Baustein `naechste_spiele`); ohne gültige Termine gelten die eigenen Zeilen. `hand` = nur die eigenen Zeilen |
+| `kopf.karte.spiele_titel` | Text | Überschrift bei `spiele` (leer = „Die nächsten Spiele“) |
+| `kopf.karte.anzahl_spiele` | Auswahl: `3`, `4`, `5`, `6` | höchstens so viele Spiele (Standard `4`) |
 | `kopf.karte.titel` | Text | Überschrift der Infokarte rechts |
 | `kopf.karte.zeilen` | Liste | Zeilen der Karte |
 | `kopf.karte.zeilen[].fett` | Text | fette Zeile (z. B. „Erwachsene“) |

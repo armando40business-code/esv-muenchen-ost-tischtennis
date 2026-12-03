@@ -88,3 +88,19 @@ test('veraltete Termine werden nie gezeigt, nur Satz und Link', () => {
   const frisch = naechsteSpiele({}, { ...ctx, spiele: { ...daten, abgerufen: '2026-11-29T09:00:00Z' }, jetzt: '2026-12-02T08:00:00Z' });
   assert.match(frisch, /<table/);
 });
+
+test('Kopf-Karte: kurze Zeilen je Spiel, leer bei veralteten Daten', async () => {
+  const { kopfZeilen } = await import('../../lib/spiele.mjs');
+  const daten = { abgerufen: '2026-12-02T05:15:00Z', spiele: [
+    { datum: '2026-12-05', zeit: '15:30', verlegt: false, heim: 'ESV München-Ost', gast: 'SpVgg Thalkirchen V', liga: 'BOL E', ergebnis: '' },
+    { datum: '2026-12-04', zeit: '20:00', verlegt: true, heim: 'TSV München-Ost V', gast: 'ESV München-Ost VI', liga: 'BKB E', ergebnis: '' },
+  ] };
+  const ctx = { warn: () => {}, heute: '2026-12-02', jetzt: '2026-12-02T12:00:00Z', spiele: daten };
+  assert.deepEqual(kopfZeilen(ctx, 4), [
+    { fett: 'Fr 04.12. · 20:00 · Herren VI', text: 'Auswärts gegen TSV München-Ost V · verlegt' },
+    { fett: 'Sa 05.12. · 15:30 · Herren I', text: 'Heim gegen SpVgg Thalkirchen V' },
+  ]);
+  assert.equal(kopfZeilen(ctx, 1).length, 1);
+  assert.deepEqual(kopfZeilen({ ...ctx, jetzt: '2026-12-20T12:00:00Z' }, 4), []);
+  assert.deepEqual(kopfZeilen({ ...ctx, spiele: null }, 4), []);
+});

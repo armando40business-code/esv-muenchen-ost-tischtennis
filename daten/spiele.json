@@ -1,25 +1,16 @@
 {
-  "abgerufen": "2026-12-02T19:52:30.385Z",
+  "abgerufen": "2026-12-03T21:20:05.404Z",
   "quelle": "https://bttv.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/clubMeetings?club=20725",
   "hinweis": "Automatisch erzeugt von tools/spiele-holen.mjs – nicht von Hand bearbeiten.",
   "spiele": [
     {
       "datum": "2026-12-03",
-      "zeit": "17:45",
+      "zeit": "18:30",
       "verlegt": true,
       "liga": "BKC MJ19",
       "heim": "ESV München-Ost",
       "gast": "TSV Grünwald II",
-      "ergebnis": ""
-    },
-    {
-      "datum": "2026-12-03",
-      "zeit": "18:30",
-      "verlegt": false,
-      "liga": "BKC MJ19",
-      "heim": "ESV München-Ost II",
-      "gast": "TSV Neubiberg-Ottobrunn II",
-      "ergebnis": ""
+      "ergebnis": "4:6"
     },
     {
       "datum": "2026-12-03",
@@ -28,7 +19,7 @@
       "liga": "BKC E",
       "heim": "SV Helfendorf IV",
       "gast": "ESV München-Ost VIII",
-      "ergebnis": ""
+      "ergebnis": "4:6"
     },
     {
       "datum": "2026-12-03",
@@ -100,6 +91,15 @@
       "liga": "BKB E",
       "heim": "SpVgg Thalkirchen IX",
       "gast": "ESV München-Ost VII",
+      "ergebnis": ""
+    },
+    {
+      "datum": "2026-12-10",
+      "zeit": "18:45",
+      "verlegt": true,
+      "liga": "BKC MJ19",
+      "heim": "ESV München-Ost II",
+      "gast": "TSV Neubiberg-Ottobrunn II",
       "ergebnis": ""
     },
     {
@@ -304,18 +304,18 @@
       "datum": "2027-01-23",
       "zeit": "15:30",
       "verlegt": false,
-      "liga": "BOL E",
+      "liga": "BOL D",
       "heim": "ESV München-Ost",
-      "gast": "ESV München-Ost II",
+      "gast": "FC Bayern München IV",
       "ergebnis": ""
     },
     {
       "datum": "2027-01-23",
       "zeit": "15:30",
       "verlegt": false,
-      "liga": "BOL D",
+      "liga": "BOL E",
       "heim": "ESV München-Ost",
-      "gast": "FC Bayern München IV",
+      "gast": "ESV München-Ost II",
       "ergebnis": ""
     },
     {
@@ -406,6 +406,24 @@
       "liga": "BOL E",
       "heim": "TSV Forstenried",
       "gast": "ESV München-Ost II",
+      "ergebnis": ""
+    },
+    {
+      "datum": "2027-02-01",
+      "zeit": "19:30",
+      "verlegt": false,
+      "liga": "BOL D",
+      "heim": "Team München e.V. II",
+      "gast": "ESV München-Ost",
+      "ergebnis": ""
+    },
+    {
+      "datum": "2027-02-01",
+      "zeit": "20:00",
+      "verlegt": false,
+      "liga": "BKC E",
+      "heim": "ESV München-Ost VIII",
+      "gast": "TTC Isar 73 München II",
       "ergebnis": ""
     }
   ]

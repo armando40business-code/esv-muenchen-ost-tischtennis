@@ -513,8 +513,28 @@ components:
       - name: karte
         label: "Info-Karte rechts"
         type: object
-        description: "Die kleine Karte rechts neben dem Text, zum Beispiel „Training diese Woche“. Leer = keine Karte."
+        description: "Die kleine Karte rechts neben dem Text. Sie zeigt entweder automatisch die nächsten Spiele oder die Zeilen, die du unten einträgst."
         fields:
+          - name: inhalt
+            label: "Was zeigt die Karte?"
+            type: select
+            default: spiele
+            description: "„Nächste Spiele“ holt die Termine jeden Tag selbst vom Verband. Gibt es gerade keine Termine, zeigt die Karte die Zeilen von unten (zum Beispiel die Trainingszeiten)."
+            options:
+              values:
+                - { value: spiele, label: "Nächste Spiele (automatisch)" }
+                - { value: hand, label: "Eigene Zeilen (unten eintragen)" }
+          - { name: spiele_titel, label: "Überschrift bei „Nächste Spiele“", type: string, description: "Leer = „Die nächsten Spiele“." }
+          - name: anzahl_spiele
+            label: "Wie viele Spiele"
+            type: select
+            default: "4"
+            options:
+              values:
+                - { value: "3", label: "3 Spiele" }
+                - { value: "4", label: "4 Spiele" }
+                - { value: "5", label: "5 Spiele" }
+                - { value: "6", label: "6 Spiele" }
           - { name: titel, label: "Überschrift der Karte", type: string, description: "Leer = keine Überschrift." }
           - name: zeilen
             label: "Zeilen der Karte"

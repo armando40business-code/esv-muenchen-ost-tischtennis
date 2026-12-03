@@ -35,6 +35,8 @@
     "bild": "/medien/bilder/hero-halle.jpg",
     "bild_beschreibung": "Spieler beim Tischtennis in der Vereinshalle",
     "karte": {
+      "inhalt": "spiele",
+      "anzahl_spiele": "4",
       "titel": "Training diese Woche",
       "zeilen": [
         {

@@ -26,6 +26,18 @@ try {
 } catch { /* yaml fehlt: Tests werden übersprungen */ }
 const ohneYaml = werkzeug ? false : 'Paket "yaml" fehlt (cd tools && npm install)';
 
+// Felder, die erst nach der Aufnahme (20.11.) ins Formular kamen und einen Standardwert haben: Pages CMS
+// füllt sie beim Speichern, deshalb stehen sie in der Erwartung zusätzlich (in Formular-Reihenfolge).
+const SPAETERE_STANDARDS = {
+  'inhalt/seiten/index.json': (o) => { o.kopf.karte = { inhalt: 'spiele', anzahl_spiele: '4', ...o.kopf.karte }; },
+};
+function erwartet(datei) {
+  if (!SPAETERE_STANDARDS[datei]) return lies('nachher', datei);
+  const o = JSON.parse(lies('nachher', datei));
+  SPAETERE_STANDARDS[datei](o);
+  return werkzeug.alsDateitext(o);
+}
+
 // Die absichtlichen Eingaben aus dem Test in der echten Oberfläche – alles andere muss die Nachbildung liefern.
 const TESTEINGABEN = {
   'inhalt/seiten/index.json': (o) => { o.kopf.ueberschrift = 'Tischtennis mitten in München-Ost (Probe).'; },
@@ -51,7 +63,7 @@ for (const [datei, eingeben] of Object.entries(TESTEINGABEN)) {
     const vorher = JSON.parse(lies('vorher', datei));
     const nachgebildet = werkzeug.speichere(vorher, felder);
     eingeben(nachgebildet);
-    assert.equal(werkzeug.alsDateitext(nachgebildet), lies('nachher', datei));
+    assert.equal(werkzeug.alsDateitext(nachgebildet), erwartet(datei));
   });
 }
 
