@@ -172,6 +172,7 @@ table.data tbody tr:hover{background:rgba(227,166,76,.07)}
 table.data td.year{font:700 .98rem var(--display);color:var(--gold);white-space:nowrap;width:1%}
 table.data td.win{color:var(--text);font-weight:600}
 table.data td.none{color:#5d716f;font-style:italic}
+[data-spiele-stand] [hidden],.hero-card [hidden],.sp-leer[hidden]{display:none!important}
 .spiel-verlegt{display:inline-block;margin-left:6px;font-size:.75rem;color:var(--gold);text-transform:uppercase;letter-spacing:.04em}
 /* Nächste Spiele: am Handy je Spiel ein kleiner Block statt breiter Tabelle */
 @media (max-width:620px){table.data.spiele{min-width:0}table.data.spiele thead{display:none}table.data.spiele tr{display:grid;grid-template-columns:auto 1fr;grid-template-areas:"datum zeit" "team ort" "gegner gegner" "liga liga";gap:3px 14px;padding:13px 16px;border-top:1px solid var(--line)}table.data.spiele tbody tr:first-child{border-top:0}table.data.spiele td{border:0;padding:0;width:auto}.sp-datum{grid-area:datum}.sp-zeit{grid-area:zeit}.sp-team{grid-area:team}.sp-ort{grid-area:ort;color:var(--muted-2)}.sp-gegner{grid-area:gegner}.sp-gegner::before{content:"gegen ";color:var(--dim)}.sp-liga{grid-area:liga;color:var(--dim);font-size:.85rem}}

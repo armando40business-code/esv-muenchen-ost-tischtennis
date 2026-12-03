@@ -97,8 +97,8 @@ test('Kopf-Karte: kurze Zeilen je Spiel, leer bei veralteten Daten', async () =>
   ] };
   const ctx = { warn: () => {}, heute: '2026-12-02', jetzt: '2026-12-02T12:00:00Z', spiele: daten };
   assert.deepEqual(kopfZeilen(ctx, 4), [
-    { fett: 'Fr 04.12. · 20:00 · Herren VI', text: 'Auswärts gegen TSV München-Ost V · verlegt' },
-    { fett: 'Sa 05.12. · 15:30 · Herren I', text: 'Heim gegen SpVgg Thalkirchen V' },
+    { datum: '2026-12-04', fett: 'Fr 04.12. · 20:00 · Herren VI', text: 'Auswärts gegen TSV München-Ost V · verlegt' },
+    { datum: '2026-12-05', fett: 'Sa 05.12. · 15:30 · Herren I', text: 'Heim gegen SpVgg Thalkirchen V' },
   ]);
   assert.equal(kopfZeilen(ctx, 1).length, 1);
   assert.deepEqual(kopfZeilen({ ...ctx, jetzt: '2026-12-20T12:00:00Z' }, 4), []);

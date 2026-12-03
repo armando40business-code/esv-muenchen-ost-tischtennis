@@ -16,6 +16,7 @@ import { bildGroesse } from './lib/bildgroesse.mjs';
 import { designCss } from './lib/design.mjs';
 import { head, seitenkopf, grosserKopf, einfacherKopf, fusszeile, SUCH_SKRIPT } from './lib/vorlagen.mjs';
 import { baustein } from './lib/bausteine.mjs';
+import { SPIELE_SKRIPT } from './lib/spiele.mjs';
 import { inhaltPruefen } from './lib/pruefung.mjs';
 
 const WURZEL = dirname(fileURLToPath(import.meta.url));
@@ -163,6 +164,7 @@ async function seiteBauen(seite, basis) {
     if (html) teile.push(html);
   }
   if (ctx.brauchtSuche) teile.push(SUCH_SKRIPT);
+  if (ctx.brauchtSpieleSkript) teile.push(SPIELE_SKRIPT);
   teile.push('</main>', '', fusszeile(ctx));
   return teile.join('\n');
 }
