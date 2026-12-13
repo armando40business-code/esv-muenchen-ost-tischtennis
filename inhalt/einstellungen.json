@@ -5,14 +5,13 @@
     "sekunden": "6",
     "meldungen": [
       {
-        "text": "Claus Erb wird erneut Vereinmeister",
-        "link": "training.html"
-      },
-      {
         "text": "Ausschreitung in der SAP-ESV Halle"
       },
       {
         "text": "Eugen Huber gewinnt 5 Satzmatch 54:53"
+      },
+      {
+        "text": "Claus Erb gewinnt Captain Morgen Cup"
       }
     ]
   },
