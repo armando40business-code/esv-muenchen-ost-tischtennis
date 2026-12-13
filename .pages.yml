@@ -264,7 +264,7 @@ content:
       - name: laufband
         label: "News-Laufband (oben auf jeder Seite)"
         type: object
-        description: "Die Meldungen laufen als schmaler Balken unter dem Menü über jede Seite. Neue Meldung: „Add an item“, Text eintragen, speichern – nach etwa zwei Minuten ist sie online."
+        description: "Die Meldungen laufen als schmaler Balken unter dem Menü über jede Seite. Neue Meldung: „Element hinzufügen“, Text eintragen, speichern – nach etwa zwei Minuten ist sie online."
         fields:
           - { name: anzeigen, label: "Laufband anzeigen", type: boolean, default: true, description: "Ausgeschaltet: kein Laufband, die Meldungen bleiben aber gespeichert." }
           - name: art

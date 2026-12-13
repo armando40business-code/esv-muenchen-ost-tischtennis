@@ -2,11 +2,11 @@
 
 ## Anmelden und speichern
 1. Öffne **app.pagescms.org** und melde dich an. Wähle das Projekt der Tischtennis-Website.
-2. Links siehst du die Gliederung. Klick auf einen Punkt, ändere etwas und klick oben rechts auf **Save**.
+2. Links siehst du die Gliederung. Klick auf einen Punkt, ändere etwas und klick oben rechts auf **Speichern**.
 3. Warte **1–2 Minuten**, dann lade die Website neu (Taste F5). Erst dann ist die Änderung zu sehen.
 
-Die Knöpfe sind englisch: **Save** = Speichern · **Add an item** = Eintrag oder Abschnitt hinzufügen ·
-**Add an entry** = neue Seite anlegen · **Expand all** / **Collapse all** = alle auf-/zuklappen ·
+Die Knöpfe sind englisch: **Speichern** = Speichern · **Element hinzufügen** = Eintrag oder Abschnitt hinzufügen ·
+**Eintrag hinzufügen** = neue Seite anlegen · **Expand all** / **Collapse all** = alle auf-/zuklappen ·
 **Remove** = Entfernen · **Cancel** = Abbrechen · **Upload** = Hochladen.
 
 ## Wo steht was?
@@ -32,26 +32,26 @@ Unter den Feldern steht ein kurzer Hilfetext. Er sagt auch, was passiert, wenn d
 
 ## Neuen Jahrgang eintragen
 1. **Turniere** → **Vereinsmeisterschaft** (oder **Facklerpokal**).
-2. Unter der Liste **Jahrgänge (Reihenfolge egal – die Website sortiert selbst)** auf **Add an item** klicken,
+2. Unter der Liste **Jahrgänge (Reihenfolge egal – die Website sortiert selbst)** auf **Element hinzufügen** klicken,
    Jahr und Namen eintragen.
 3. Der neue Jahrgang steht **im Formular ganz unten, auf der Website oben**. Du musst nichts verschieben.
 4. Ein leeres Feld erscheint auf der Seite als „—“. Eine zweite Paarung kommt in dasselbe Feld, in eine **neue Zeile**.
-5. **Save**. Die Liste ist lang: Danach kann die Seite kurz hängen – einfach warten, nicht noch einmal klicken.
+5. **Speichern**. Die Liste ist lang: Danach kann die Seite kurz hängen – einfach warten, nicht noch einmal klicken.
 
 ## Tabelle aus Excel einstellen
 1. Speichere die Tabelle in Excel als **.xlsx**. Die erste Zeile wird zur Kopfzeile.
-2. Öffne die Seite und füge mit **Add an item** einen Abschnitt der Art **Tabelle (Excel)** hinzu.
+2. Öffne die Seite und füge mit **Element hinzufügen** einen Abschnitt der Art **Tabelle (Excel)** hinzu.
 3. Entweder bei **Excel-Datei** die Datei hochladen. Oder in Excel die Zellen markieren, kopieren und im Feld
    **Aus Excel eingefügt** einfügen. Wenn beides ausgefüllt ist, gilt die Datei.
-4. **Save**.
+4. **Speichern**.
 
 ## News-Laufband
 Der schmale Balken unter dem Menü zeigt deine Meldungen auf jeder Seite.
-1. **Einstellungen** → **News-Laufband (oben auf jeder Seite)** → **Meldungen** → **Add an item**.
+1. **Einstellungen** → **News-Laufband (oben auf jeder Seite)** → **Meldungen** → **Element hinzufügen**.
 2. **Text der Meldung** eintragen, zum Beispiel „Herren I gewinnt das Derby 9:5“.
 3. Freiwillig: **Link** (wohin ein Klick führt) und **Anzeigen bis** (z. B. 24.12.2026 – danach verschwindet die
    Meldung von selbst).
-4. **Save**. Nach etwa zwei Minuten läuft die Meldung über die Seite. Alte Meldungen mit dem Papierkorb löschen.
+4. **Speichern**. Nach etwa zwei Minuten läuft die Meldung über die Seite. Alte Meldungen mit dem Papierkorb löschen.
 Mit **Laufband anzeigen** schaltest du den ganzen Balken aus und wieder an.
 
 ## Nächste Spiele (läuft von selbst)
@@ -64,9 +64,9 @@ im Moment die Trainingszeiten. Im Abschnitt **Nächste Spiele (automatisch)** ka
 Überschrift, Text und die Zahl der gezeigten Spiele ändern. Stimmt ein Termin nicht, muss er in click-TT korrigiert werden.
 
 ## Neuen Abschnitt oder neue Seite anlegen
-- **Neuer Abschnitt:** Seite öffnen → **Abschnitte der Seite** → **Add an item** → die Art wählen, zum Beispiel
+- **Neuer Abschnitt:** Seite öffnen → **Abschnitte der Seite** → **Element hinzufügen** → die Art wählen, zum Beispiel
   **Freier Text**, **Karten**, **Tabelle (Excel)** oder **Bilder**. Mit dem Griff links schiebst du ihn an die richtige Stelle.
-- **Neue Seite:** **Seiten** → **Weitere Seiten** → **Add an entry**. Trag bei **Kurzname der Seite** den Namen ein
+- **Neue Seite:** **Seiten** → **Weitere Seiten** → **Eintrag hinzufügen**. Trag bei **Kurzname der Seite** den Namen ein
   (daraus wird die Adresse) und füll die Abschnitte aus. Soll sie im Menü stehen, schalte **Im Menü oben anzeigen** ein.
   Nimm nicht den Namen einer der festen Seiten.
 
