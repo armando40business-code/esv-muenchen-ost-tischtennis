@@ -342,5 +342,11 @@ h3.ehren-titel:first-of-type{margin-top:28px}
 .lb-item::after{content:"";position:absolute;right:24px;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:var(--gold)}
 a.lb-item:hover{color:var(--gold-l)}
 @keyframes lb-lauf{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:reduce){.lb-band{animation:none;white-space:normal;display:block}.lb-kopie{display:none}.lb-in{height:auto;padding-top:8px;padding-bottom:8px}.lb-item{display:inline-block}}
+/* Dia-Show-Variante: eine Meldung nach der anderen */
+.lb-dia .lb-band{display:grid;animation:none;width:100%}
+.lb-dia .lb-item{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .5s,transform .5s,visibility .5s;padding-right:0;overflow:hidden;text-overflow:ellipsis}
+.lb-dia .lb-item::after{display:none}
+.lb-dia .lb-item.lb-aktiv{opacity:1;visibility:visible;transform:none}
+.lb-dia .lb-fenster{-webkit-mask-image:none;mask-image:none}
+@media (prefers-reduced-motion:reduce){.lb-dia .lb-item{transition:none}.lb-dia .lb-band{display:grid}.lb-band{animation:none;white-space:normal;display:block}.lb-kopie{display:none}.lb-in{height:auto;padding-top:8px;padding-bottom:8px}.lb-item{display:inline-block}}
 @media (max-width:620px){.lb-in{padding:0 16px;gap:10px}.lb-titel{font-size:.68rem}}

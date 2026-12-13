@@ -267,6 +267,25 @@ content:
         description: "Die Meldungen laufen als schmaler Balken unter dem Menü über jede Seite. Neue Meldung: „Add an item“, Text eintragen, speichern – nach etwa zwei Minuten ist sie online."
         fields:
           - { name: anzeigen, label: "Laufband anzeigen", type: boolean, default: true, description: "Ausgeschaltet: kein Laufband, die Meldungen bleiben aber gespeichert." }
+          - name: art
+            label: "Wie sollen die Meldungen erscheinen?"
+            type: select
+            default: laufend
+            options:
+              values:
+                - { value: laufend, label: "Laufband (Text läuft von rechts nach links)" }
+                - { value: dia, label: "Dia-Show (eine Meldung nach der anderen)" }
+          - name: sekunden
+            label: "Dia-Show: Sekunden je Meldung"
+            type: select
+            default: "6"
+            description: "Gilt nur für die Dia-Show."
+            options:
+              values:
+                - { value: "4", label: "4 Sekunden" }
+                - { value: "6", label: "6 Sekunden" }
+                - { value: "8", label: "8 Sekunden" }
+                - { value: "10", label: "10 Sekunden" }
           - { name: titel, label: "Wort vor den Meldungen", type: string, description: "Steht links im Balken. Leer = „News“." }
           - name: meldungen
             label: "Meldungen"

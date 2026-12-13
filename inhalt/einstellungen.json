@@ -1,6 +1,8 @@
 {
   "laufband": {
     "anzeigen": true,
+    "art": "laufend",
+    "sekunden": "6",
     "meldungen": [
       {
         "text": "Neue Saison 2026/27: alle Spiele und Tabellen auf der Startseite",

@@ -30,7 +30,7 @@ const ohneYaml = werkzeug ? false : 'Paket "yaml" fehlt (cd tools && npm install
 // füllt sie beim Speichern, deshalb stehen sie in der Erwartung zusätzlich (in Formular-Reihenfolge).
 const SPAETERE_STANDARDS = {
   'inhalt/seiten/index.json': (o) => { o.kopf.karte = { inhalt: 'spiele', anzahl_spiele: '4', ...o.kopf.karte }; },
-  'inhalt/einstellungen.json': (o) => { const r = { laufband: { anzeigen: true }, ...o }; Object.keys(o).forEach((k) => delete o[k]); Object.assign(o, r); },
+  'inhalt/einstellungen.json': (o) => { const r = { laufband: { anzeigen: true, art: 'laufend', sekunden: '6' }, ...o }; Object.keys(o).forEach((k) => delete o[k]); Object.assign(o, r); },
 };
 function erwartet(datei) {
   if (!SPAETERE_STANDARDS[datei]) return lies('nachher', datei);

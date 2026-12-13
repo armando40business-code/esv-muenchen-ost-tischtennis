@@ -67,6 +67,8 @@ festen Seiten sind nicht erlaubt.
 | Feld | Art | Bedeutung | Standard |
 |---|---|---|---|
 | `laufband.anzeigen` | Ja/Nein | News-Laufband unter dem Seitenkopf jeder Seite zeigen | `true` |
+| `laufband.art` | Auswahl: `laufend`, `dia` | durchlaufender Text oder eine Meldung nach der anderen (Dia-Show, Pause bei Maus/Fokus) | `laufend` |
+| `laufband.sekunden` | Auswahl: `4`, `6`, `8`, `10` | Dia-Show: Sekunden je Meldung | `6` |
 | `laufband.titel` | Text | Wort links im Balken | „News“ |
 | `laufband.meldungen` | Liste | Meldungen, laufen hintereinander durch | – |
 | `laufband.meldungen[].text` | Text | Text der Meldung (leer = übersprungen) | – |
