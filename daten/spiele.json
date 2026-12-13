@@ -1,170 +1,8 @@
 {
-  "abgerufen": "2026-12-03T21:49:57.525Z",
+  "abgerufen": "2026-12-13T16:29:45.853Z",
   "quelle": "https://bttv.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/clubMeetings?club=20725",
   "hinweis": "Automatisch erzeugt von tools/spiele-holen.mjs – nicht von Hand bearbeiten.",
   "spiele": [
-    {
-      "datum": "2026-12-03",
-      "zeit": "18:30",
-      "verlegt": true,
-      "liga": "BKC MJ19",
-      "heim": "ESV München-Ost",
-      "gast": "TSV Grünwald II",
-      "ergebnis": "4:6"
-    },
-    {
-      "datum": "2026-12-03",
-      "zeit": "19:30",
-      "verlegt": false,
-      "liga": "BKC E",
-      "heim": "SV Helfendorf IV",
-      "gast": "ESV München-Ost VIII",
-      "ergebnis": "4:6"
-    },
-    {
-      "datum": "2026-12-03",
-      "zeit": "20:00",
-      "verlegt": false,
-      "liga": "BKC E",
-      "heim": "ESV München-Ost IX",
-      "gast": "TS Jahn München IV",
-      "ergebnis": "4:6"
-    },
-    {
-      "datum": "2026-12-03",
-      "zeit": "20:30",
-      "verlegt": true,
-      "liga": "BL E",
-      "heim": "TSV Hofolding",
-      "gast": "ESV München-Ost IV",
-      "ergebnis": ""
-    },
-    {
-      "datum": "2026-12-04",
-      "zeit": "20:00",
-      "verlegt": false,
-      "liga": "BKB E",
-      "heim": "TSV München-Ost V",
-      "gast": "ESV München-Ost VI",
-      "ergebnis": ""
-    },
-    {
-      "datum": "2026-12-05",
-      "zeit": "15:30",
-      "verlegt": false,
-      "liga": "BOL E",
-      "heim": "ESV München-Ost",
-      "gast": "SpVgg Thalkirchen V",
-      "ergebnis": ""
-    },
-    {
-      "datum": "2026-12-05",
-      "zeit": "18:30",
-      "verlegt": false,
-      "liga": "BOL E",
-      "heim": "ESV München-Ost II",
-      "gast": "TSV München-Ost",
-      "ergebnis": ""
-    },
-    {
-      "datum": "2026-12-07",
-      "zeit": "20:00",
-      "verlegt": false,
-      "liga": "BKC E",
-      "heim": "ESV München-Ost VIII",
-      "gast": "TSV Hofolding III",
-      "ergebnis": ""
-    },
-    {
-      "datum": "2026-12-09",
-      "zeit": "19:45",
-      "verlegt": false,
-      "liga": "BKA E",
-      "heim": "TTC München-Neuhausen II",
-      "gast": "ESV München-Ost V",
-      "ergebnis": ""
-    },
-    {
-      "datum": "2026-12-09",
-      "zeit": "20:00",
-      "verlegt": false,
-      "liga": "BKB E",
-      "heim": "SpVgg Thalkirchen IX",
-      "gast": "ESV München-Ost VII",
-      "ergebnis": ""
-    },
-    {
-      "datum": "2026-12-10",
-      "zeit": "18:45",
-      "verlegt": true,
-      "liga": "BKC MJ19",
-      "heim": "ESV München-Ost II",
-      "gast": "TSV Neubiberg-Ottobrunn II",
-      "ergebnis": ""
-    },
-    {
-      "datum": "2026-12-10",
-      "zeit": "20:00",
-      "verlegt": false,
-      "liga": "BKB E",
-      "heim": "ESV München-Ost VI",
-      "gast": "TSV München-Ost VII",
-      "ergebnis": ""
-    },
-    {
-      "datum": "2026-12-10",
-      "zeit": "20:00",
-      "verlegt": false,
-      "liga": "BL E",
-      "heim": "ESV München-Ost IV",
-      "gast": "SV Helfendorf II",
-      "ergebnis": ""
-    },
-    {
-      "datum": "2026-12-11",
-      "zeit": "19:15",
-      "verlegt": false,
-      "liga": "BKC E",
-      "heim": "TTC Isar 73 München",
-      "gast": "ESV München-Ost IX",
-      "ergebnis": ""
-    },
-    {
-      "datum": "2026-12-11",
-      "zeit": "20:00",
-      "verlegt": false,
-      "liga": "BL E",
-      "heim": "TSV München-Ost II",
-      "gast": "ESV München-Ost III",
-      "ergebnis": ""
-    },
-    {
-      "datum": "2026-12-12",
-      "zeit": "13:30",
-      "verlegt": false,
-      "liga": "BOL E",
-      "heim": "SpVgg Thalkirchen V",
-      "gast": "ESV München-Ost II",
-      "ergebnis": ""
-    },
-    {
-      "datum": "2026-12-12",
-      "zeit": "16:30",
-      "verlegt": false,
-      "liga": "BOL D",
-      "heim": "TSV Milbertshofen",
-      "gast": "ESV München-Ost",
-      "ergebnis": ""
-    },
-    {
-      "datum": "2026-12-12",
-      "zeit": "18:30",
-      "verlegt": false,
-      "liga": "BOL E",
-      "heim": "ESV München-Ost",
-      "gast": "TSV Forstenried",
-      "ergebnis": ""
-    },
     {
       "datum": "2026-12-19",
       "zeit": "10:00",
@@ -196,18 +34,18 @@
       "datum": "2027-01-14",
       "zeit": "20:00",
       "verlegt": false,
-      "liga": "BKB E",
-      "heim": "ESV München-Ost VI",
-      "gast": "TSV Grünwald II",
+      "liga": "BL E",
+      "heim": "ESV München-Ost IV",
+      "gast": "TSV Steinhöring 1950",
       "ergebnis": ""
     },
     {
       "datum": "2027-01-14",
       "zeit": "20:00",
       "verlegt": false,
-      "liga": "BL E",
-      "heim": "ESV München-Ost IV",
-      "gast": "TSV Steinhöring 1950",
+      "liga": "BKB E",
+      "heim": "ESV München-Ost VI",
+      "gast": "TSV Grünwald II",
       "ergebnis": ""
     },
     {
@@ -304,18 +142,18 @@
       "datum": "2027-01-23",
       "zeit": "15:30",
       "verlegt": false,
-      "liga": "BOL D",
+      "liga": "BOL E",
       "heim": "ESV München-Ost",
-      "gast": "FC Bayern München IV",
+      "gast": "ESV München-Ost II",
       "ergebnis": ""
     },
     {
       "datum": "2027-01-23",
       "zeit": "15:30",
       "verlegt": false,
-      "liga": "BOL E",
+      "liga": "BOL D",
       "heim": "ESV München-Ost",
-      "gast": "ESV München-Ost II",
+      "gast": "FC Bayern München IV",
       "ergebnis": ""
     },
     {
@@ -424,6 +262,78 @@
       "liga": "BKC E",
       "heim": "ESV München-Ost VIII",
       "gast": "TTC Isar 73 München II",
+      "ergebnis": ""
+    },
+    {
+      "datum": "2027-02-04",
+      "zeit": "19:30",
+      "verlegt": false,
+      "liga": "BL E",
+      "heim": "SV Helfendorf II",
+      "gast": "ESV München-Ost IV",
+      "ergebnis": ""
+    },
+    {
+      "datum": "2027-02-04",
+      "zeit": "20:00",
+      "verlegt": false,
+      "liga": "BKB E",
+      "heim": "ESV München-Ost VI",
+      "gast": "TTC Perlach IV",
+      "ergebnis": ""
+    },
+    {
+      "datum": "2027-02-04",
+      "zeit": "20:00",
+      "verlegt": false,
+      "liga": "BL E",
+      "heim": "ESV München-Ost III",
+      "gast": "TSV München-Ost II",
+      "ergebnis": ""
+    },
+    {
+      "datum": "2027-02-04",
+      "zeit": "20:00",
+      "verlegt": false,
+      "liga": "BKC E",
+      "heim": "ESV München-Ost IX",
+      "gast": "SV Putzbrunn III",
+      "ergebnis": ""
+    },
+    {
+      "datum": "2027-02-05",
+      "zeit": "19:30",
+      "verlegt": false,
+      "liga": "BKA E",
+      "heim": "ESV München-Ost V",
+      "gast": "FC Bayern München VIII",
+      "ergebnis": ""
+    },
+    {
+      "datum": "2027-02-05",
+      "zeit": "20:00",
+      "verlegt": false,
+      "liga": "BOL E",
+      "heim": "TSV München-Ost",
+      "gast": "ESV München-Ost II",
+      "ergebnis": ""
+    },
+    {
+      "datum": "2027-02-06",
+      "zeit": "14:00",
+      "verlegt": false,
+      "liga": "BOL E",
+      "heim": "TSV Dachau 65 IV",
+      "gast": "ESV München-Ost",
+      "ergebnis": ""
+    },
+    {
+      "datum": "2027-02-06",
+      "zeit": "18:30",
+      "verlegt": false,
+      "liga": "BOL E",
+      "heim": "ESV München-Ost II",
+      "gast": "SpVgg Thalkirchen V",
       "ergebnis": ""
     }
   ]

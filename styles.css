@@ -330,3 +330,17 @@ h3.ehren-titel:first-of-type{margin-top:28px}
 .bilder-raster picture{display:block}
 .bilder-raster .bild img{width:auto;max-width:100%;height:auto;margin:0 auto}
 .bilder-raster figcaption{margin-top:auto}
+
+/* News-Laufband unter dem Seitenkopf */
+.laufband{background:var(--ink-800);border-bottom:1px solid var(--line);font-size:.92rem}
+.lb-in{max-width:1180px;margin:0 auto;padding:0 24px;display:flex;align-items:center;gap:14px;height:40px}
+.lb-titel{flex:none;font:700 .74rem var(--body);text-transform:uppercase;letter-spacing:1.4px;color:#12242B;background:var(--gold);padding:4px 9px;border-radius:5px}
+.lb-fenster{flex:1;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.lb-band{display:inline-flex;white-space:nowrap;animation:lb-lauf var(--lb-dauer,30s) linear infinite}
+.laufband:hover .lb-band,.laufband:focus-within .lb-band{animation-play-state:paused}
+.lb-item{color:var(--text);text-decoration:none;padding-right:56px;position:relative}
+.lb-item::after{content:"";position:absolute;right:24px;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:var(--gold)}
+a.lb-item:hover{color:var(--gold-l)}
+@keyframes lb-lauf{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.lb-band{animation:none;white-space:normal;display:block}.lb-kopie{display:none}.lb-in{height:auto;padding-top:8px;padding-bottom:8px}.lb-item{display:inline-block}}
+@media (max-width:620px){.lb-in{padding:0 16px;gap:10px}.lb-titel{font-size:.68rem}}

@@ -1,0 +1,32 @@
+// News-Laufband: Datumsformate, Ablauf, Ausschalten, HTML.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { bisDatum, aktuelleMeldungen, laufband } from '../../lib/laufband.mjs';
+
+test('Datumsformate', () => {
+  assert.equal(bisDatum('24.12.2026'), '2026-12-24');
+  assert.equal(bisDatum('1.2.27'), '2027-02-01');
+  assert.equal(bisDatum('2026-12-24'), '2026-12-24');
+  assert.equal(bisDatum(''), '');
+  assert.equal(bisDatum('Weihnachten'), null);
+  assert.equal(bisDatum('31.13.2026'), null);
+});
+
+test('abgelaufene, leere und ausgeschaltete Meldungen fallen weg', () => {
+  const lb = { meldungen: [{ text: 'A', bis: '01.12.2026' }, { text: '' }, { text: 'B', bis: '13.12.2026' }, { text: 'C' }, { text: 'D', bis: 'bald' }] };
+  const w = [];
+  assert.deepEqual(aktuelleMeldungen(lb, '2026-12-13', (m) => w.push(m)).map((m) => m.text), ['B', 'C', 'D']);
+  assert.equal(w.length, 1);
+  assert.deepEqual(aktuelleMeldungen({ ...lb, anzeigen: false }, '2026-12-13'), []);
+});
+
+test('HTML: Titel, Link, Kopie für die Schleife; nichts ohne Meldungen', () => {
+  const ctx = { heute: '2026-12-13', basisUrl: 'https://x', warn: () => {}, einst: { laufband: { meldungen: [{ text: 'Derby 9:5', link: 'mannschaften.html', bis: '20.12.2026' }, { text: 'Weihnachtsfeier <b>' }] } } };
+  const h = laufband(ctx);
+  assert.match(h, /class="lb-titel">News</);
+  assert.match(h, /href="mannschaften\.html"[^>]*data-bis="2026-12-20">Derby 9:5/);
+  assert.match(h, /Weihnachtsfeier &lt;b&gt;/);
+  assert.equal((h.match(/lb-kopie/g) || []).length, 2);
+  assert.match(h, /aria-hidden="true"/);
+  assert.equal(laufband({ ...ctx, einst: {} }), '');
+});

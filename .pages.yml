@@ -261,6 +261,24 @@ content:
     format: json
     operations: { create: false, rename: false, delete: false }
     fields:
+      - name: laufband
+        label: "News-Laufband (oben auf jeder Seite)"
+        type: object
+        description: "Die Meldungen laufen als schmaler Balken unter dem Menü über jede Seite. Neue Meldung: „Add an item“, Text eintragen, speichern – nach etwa zwei Minuten ist sie online."
+        fields:
+          - { name: anzeigen, label: "Laufband anzeigen", type: boolean, default: true, description: "Ausgeschaltet: kein Laufband, die Meldungen bleiben aber gespeichert." }
+          - { name: titel, label: "Wort vor den Meldungen", type: string, description: "Steht links im Balken. Leer = „News“." }
+          - name: meldungen
+            label: "Meldungen"
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "Meldung {index}: {text}"
+            fields:
+              - { name: text, label: "Text der Meldung", type: string, required: true, description: "Ein kurzer Satz, zum Beispiel „Herren I gewinnt das Derby 9:5“." }
+              - { name: link, component: link_ziel, label: "Link (freiwillig)", description: "Wohin ein Klick auf die Meldung führt, zum Beispiel training.html oder https://… Leer = kein Link." }
+              - { name: bis, label: "Anzeigen bis (freiwillig)", type: string, description: "Datum wie 24.12.2026. Danach verschwindet die Meldung von selbst. Leer = bleibt stehen, bis du sie löschst." }
       - name: verein
         label: "Verein (Seitenkopf)"
         type: object

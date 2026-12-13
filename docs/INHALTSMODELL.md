@@ -66,6 +66,12 @@ festen Seiten sind nicht erlaubt.
 
 | Feld | Art | Bedeutung | Standard |
 |---|---|---|---|
+| `laufband.anzeigen` | Ja/Nein | News-Laufband unter dem Seitenkopf jeder Seite zeigen | `true` |
+| `laufband.titel` | Text | Wort links im Balken | „News“ |
+| `laufband.meldungen` | Liste | Meldungen, laufen hintereinander durch | – |
+| `laufband.meldungen[].text` | Text | Text der Meldung (leer = übersprungen) | – |
+| `laufband.meldungen[].link` | Linkziel | Ziel beim Klick | – |
+| `laufband.meldungen[].bis` | Text (Datum `TT.MM.JJJJ` oder `JJJJ-MM-TT`) | danach ausgeblendet (beim Bau und im Browser); ungültig = Warnung, bleibt stehen | – |
 | `verein.name` | Text | Vereinsname im Seitenkopf (fett) | – |
 | `verein.abteilung` | Text | Zeile unter dem Namen im Seitenkopf | – |
 | `verein.logo` | Bildpfad | Wappen im Seitenkopf, in der Fußzeile und als Favicon | – (ohne Logo kein Bild) |

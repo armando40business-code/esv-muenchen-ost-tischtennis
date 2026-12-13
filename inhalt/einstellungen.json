@@ -1,4 +1,17 @@
 {
+  "laufband": {
+    "anzeigen": true,
+    "meldungen": [
+      {
+        "text": "Neue Saison 2026/27: alle Spiele und Tabellen auf der Startseite",
+        "link": "index.html"
+      },
+      {
+        "text": "Schnuppertraining jederzeit – einfach Montag oder Donnerstag vorbeikommen",
+        "link": "training.html"
+      }
+    ]
+  },
   "verein": {
     "name": "ESV München-Ost",
     "abteilung": "Abteilung Tischtennis",

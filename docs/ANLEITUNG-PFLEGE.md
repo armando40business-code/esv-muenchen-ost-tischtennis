@@ -45,6 +45,15 @@ Unter den Feldern steht ein kurzer Hilfetext. Er sagt auch, was passiert, wenn d
    **Aus Excel eingefügt** einfügen. Wenn beides ausgefüllt ist, gilt die Datei.
 4. **Save**.
 
+## News-Laufband
+Der schmale Balken unter dem Menü zeigt deine Meldungen auf jeder Seite.
+1. **Einstellungen** → **News-Laufband (oben auf jeder Seite)** → **Meldungen** → **Add an item**.
+2. **Text der Meldung** eintragen, zum Beispiel „Herren I gewinnt das Derby 9:5“.
+3. Freiwillig: **Link** (wohin ein Klick führt) und **Anzeigen bis** (z. B. 24.12.2026 – danach verschwindet die
+   Meldung von selbst).
+4. **Save**. Nach etwa zwei Minuten läuft die Meldung über die Seite. Alte Meldungen mit dem Papierkorb löschen.
+Mit **Laufband anzeigen** schaltest du den ganzen Balken aus und wieder an.
+
 ## Nächste Spiele (läuft von selbst)
 Auf der Startseite steht die Tabelle **Die nächsten Spiele**. Die Termine holt die Website zweimal am Tag (morgens und
 nachmittags) selbst vom Bayerischen Tischtennis-Verband (click-TT) – du musst nichts eintragen. Verlegt der Staffelleiter
