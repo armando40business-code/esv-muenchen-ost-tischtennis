@@ -5,9 +5,8 @@
 2. Links siehst du die Gliederung. Klick auf einen Punkt, ändere etwas und klick oben rechts auf **Speichern**.
 3. Warte **1–2 Minuten**, dann lade die Website neu (Taste F5). Erst dann ist die Änderung zu sehen.
 
-Die Knöpfe sind englisch: **Speichern** = Speichern · **Element hinzufügen** = Eintrag oder Abschnitt hinzufügen ·
-**Eintrag hinzufügen** = neue Seite anlegen · **Expand all** / **Collapse all** = alle auf-/zuklappen ·
-**Remove** = Entfernen · **Cancel** = Abbrechen · **Upload** = Hochladen.
+Die Oberfläche ist auf Deutsch: **Speichern**, **Element hinzufügen** (neuer Eintrag oder Abschnitt), der
+Papierkorb löscht einen Eintrag. Ist sie bei dir englisch, heißen die Knöpfe **Save**, **Add an item** und **Remove**.
 
 ## Wo steht was?
 - **Seiten:** Startseite, Mannschaften, Training, Historie, Vereinsmeisterschaft, Kontakt, Impressum, Datenschutz.
