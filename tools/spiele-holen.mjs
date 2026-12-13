@@ -98,7 +98,7 @@ async function main() {
       html = dekodieren(readFileSync(quelle));
     } else {
       quelle = abrufUrl();
-      const antwort = await fetch(quelle, { signal: AbortSignal.timeout(30000), headers: { 'User-Agent': 'esv-tischtennis-website (Spieltermine, 1x taeglich)' } });
+      const antwort = await fetch(quelle, { signal: AbortSignal.timeout(30000), headers: { 'User-Agent': 'ESV-Muenchen-Ost-Tischtennis-Website/1.0 (+https://esv-tischtennis.pages.dev)' } });
       if (!antwort.ok) throw new Error(`HTTP ${antwort.status}`);
       html = dekodieren(new Uint8Array(await antwort.arrayBuffer()));
     }
