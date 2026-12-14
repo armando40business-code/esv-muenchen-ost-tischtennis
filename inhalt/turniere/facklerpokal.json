@@ -8,6 +8,10 @@
   },
   "jahrgaenge": [
     {
+      "jahr": "2026",
+      "sieger": "Franz Klammer/ Peter Alexander"
+    },
+    {
       "jahr": "2025",
       "sieger": "Gattinger / Ferner",
       "zweiter": "Einsiedler / Fälschle"
@@ -231,10 +235,6 @@
     },
     {
       "jahr": "1980"
-    },
-    {
-      "jahr": "2026",
-      "sieger": "Peter Maffay/Klinnsmann"
     }
   ]
 }
