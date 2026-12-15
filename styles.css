@@ -352,14 +352,7 @@ a.lb-item:hover{color:var(--gold-l)}
 .laufband [hidden]{display:none!important}
 button.lb-item{background:none;border:0;margin:0;padding:0 56px 0 0;font:inherit;color:var(--text);cursor:pointer;text-align:left}
 button.lb-item:hover,.lb-item[aria-expanded=true]{color:var(--gold-l)}
-.lb-auf{position:relative;flex:none;display:inline-flex;align-items:center;justify-content:center;width:28px;height:38px;margin-right:-8px;background:none;border:0;padding:0;cursor:pointer}
-.lb-auf::after{content:"";width:7px;height:7px;border:solid var(--gold);border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);transition:transform .25s}
-.lb-auf:hover::after{border-color:var(--gold-l)}
-.lb-auf span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.lb-offen-text,.lb-auf[aria-expanded=true] .lb-zu-text{display:none}
-.lb-auf[aria-expanded=true] .lb-offen-text{display:inline}
 .lb-klickbar>.lb-in{cursor:pointer}
-.lb-auf[aria-expanded=true]::after{transform:translateY(2px) rotate(225deg)}
 .lb-offen .lb-band{animation-play-state:paused}
 .lb-panel{border-top:1px solid var(--line);background:var(--ink-700);animation:lb-auf .3s ease-out}
 @keyframes lb-auf{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
