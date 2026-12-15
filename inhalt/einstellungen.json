@@ -1,6 +1,6 @@
 {
   "laufband": {
-    "anzeigen": true,
+    "anzeigen": false,
     "art": "laufend",
     "sekunden": "6",
     "titel": "Satiere",
