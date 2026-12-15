@@ -48,6 +48,8 @@ Unter den Feldern steht ein kurzer Hilfetext. Er sagt auch, was passiert, wenn d
 Der schmale Balken unter dem Menü zeigt deine Meldungen auf jeder Seite.
 1. **Einstellungen** → **News-Laufband (oben auf jeder Seite)** → **Meldungen** → **Element hinzufügen**.
 2. **Text der Meldung** eintragen, zum Beispiel „Herren I gewinnt das Derby 9:5“.
+   Freiwillig dazu: **Ausführlicher Bericht** (längerer Text) und **Bild zum Bericht**. Klickt jemand auf die Meldung,
+   klappt der Bericht mit dem Bild unter dem Balken auf. Nur Bilder nehmen, mit denen die Abgebildeten einverstanden sind.
 3. Freiwillig: **Link** (wohin ein Klick führt) und **Anzeigen bis** (z. B. 24.12.2026 – danach verschwindet die
    Meldung von selbst).
 4. **Speichern**. Nach etwa zwei Minuten läuft die Meldung über die Seite. Alte Meldungen mit dem Papierkorb löschen.
