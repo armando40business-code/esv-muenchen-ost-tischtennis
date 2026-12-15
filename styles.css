@@ -352,9 +352,9 @@ a.lb-item:hover{color:var(--gold-l)}
 .laufband [hidden]{display:none!important}
 button.lb-item{background:none;border:0;margin:0;padding:0 56px 0 0;font:inherit;color:var(--text);cursor:pointer;text-align:left}
 button.lb-item:hover,.lb-item[aria-expanded=true]{color:var(--gold-l)}
-.lb-auf{flex:none;display:inline-flex;align-items:center;gap:9px;background:var(--gold);border:1px solid var(--gold);border-radius:6px;color:#12242B;font:700 .82rem var(--body);padding:5px 12px;cursor:pointer;white-space:nowrap}
-.lb-auf::after{content:"";width:7px;height:7px;border:solid #12242B;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);transition:transform .25s}
-.lb-auf:hover{background:var(--gold-l);border-color:var(--gold-l)}
+.lb-auf{flex:none;display:inline-flex;align-items:center;gap:8px;background:none;border:0;color:var(--muted);font:500 .84rem var(--body);padding:6px 2px;cursor:pointer;white-space:nowrap}
+.lb-auf::after{content:"";width:6px;height:6px;border:solid var(--gold);border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);transition:transform .25s}
+.lb-auf:hover,.lb-klickbar:hover .lb-auf{color:var(--gold-l)}
 .lb-offen-text,.lb-auf[aria-expanded=true] .lb-zu-text{display:none}
 .lb-auf[aria-expanded=true] .lb-offen-text{display:inline}
 /* Der ganze Balken ist anklickbar und zeigt das auch */
@@ -382,8 +382,17 @@ button.lb-item{text-decoration:underline;text-decoration-color:rgba(227,166,76,.
 .lb-wahl button:hover{border-color:var(--gold)}
 .lb-wahl button[aria-expanded=true]{border-color:var(--gold);color:var(--gold-l)}
 .laufband button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
-@media (max-width:620px){.laufband .lb-in{height:46px}.lb-auf{padding:8px 10px;font-size:.78rem}}
 @media (max-width:760px){.lb-mit-bild{grid-template-columns:1fr;gap:20px}.lb-panel-in{padding:64px 16px 26px}.lb-zu{top:12px;right:12px}}
 @media (prefers-reduced-motion:reduce){.lb-panel{animation:none}}
 @media (prefers-reduced-motion:reduce){.lb-dia .lb-item{transition:none}.lb-dia .lb-band{display:grid}.lb-band{animation:none;white-space:normal;display:block}.lb-kopie{display:none}.lb-in{height:auto;padding-top:8px;padding-bottom:8px}.lb-item{display:inline-block}}
-@media (max-width:620px){.lb-in{padding:0 16px;gap:10px}.lb-titel{font-size:.68rem}}
+/* Handy: Wort klein ueber dem Text, Meldung ueber die ganze Breite, statt des Knopfs nur ein kleiner Pfeil */
+@media (max-width:620px){
+.laufband .lb-in{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:10px;row-gap:1px;align-items:center;height:auto;padding:7px 16px 8px}
+.lb-titel{grid-column:1/-1;justify-self:start;background:none;color:var(--gold);padding:0;border-radius:0;font-size:.66rem;line-height:1.4;letter-spacing:1.2px}
+.lb-fenster{min-width:0;font-size:1rem;line-height:1.5;-webkit-mask-image:linear-gradient(90deg,#000 94%,transparent);mask-image:linear-gradient(90deg,#000 94%,transparent)}
+.lb-auf{position:relative;padding:6px 4px}
+.lb-auf span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+}
+/* Sehr schmale Handys: lange Woerter im Zahlenband duerfen umbrechen */
+.stat{min-width:0}
+@media (max-width:360px){.stat{padding-left:16px;padding-right:12px}.stat span{font-size:.84rem;hyphens:auto;overflow-wrap:anywhere}}
