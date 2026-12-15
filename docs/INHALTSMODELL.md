@@ -72,7 +72,7 @@ festen Seiten sind nicht erlaubt.
 | `laufband.titel` | Text | Wort links im Balken | „News“ |
 | `laufband.meldungen` | Liste | Meldungen, laufen hintereinander durch | – |
 | `laufband.meldungen[].text` | Text | Text der Meldung (leer = übersprungen) | – |
-| `laufband.meldungen[].bericht` | Fließtext | ausführlicher Beitrag, klappt beim Klick unter dem Balken auf | – |
+| `laufband.meldungen[].bericht` | Fließtext | ausführlicher Beitrag, klappt beim Klick unter dem Balken auf; leer = nur Überschrift mit Hinweis | – |
 | `laufband.meldungen[].bild` | Bildpfad | Bild im aufgeklappten Beitrag (Alternativtext = Meldungstext) | – |
 | `laufband.meldungen[].link` | Linkziel | ohne Bericht/Bild: Ziel beim Klick; sonst „Mehr dazu →“ unter dem Bericht | – |
 | `laufband.meldungen[].bis` | Text (Datum `TT.MM.JJJJ` oder `JJJJ-MM-TT`) | danach ausgeblendet (beim Bau und im Browser); ungültig = Warnung, bleibt stehen | – |

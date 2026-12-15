@@ -35,7 +35,7 @@ test('Dia-Show: Klasse, Sekunden, erste Meldung sichtbar, keine Kopien', () => {
   const ctx = { heute: '2026-12-13', basisUrl: 'https://x', warn: () => {}, einst: { laufband: { art: 'dia', sekunden: '8', meldungen: [{ text: 'Eins' }, { text: 'Zwei' }] } } };
   const h = laufband(ctx);
   assert.match(h, /class="laufband lb-dia"[^>]*data-sekunden="8"/);
-  assert.match(h, /class="lb-item lb-aktiv">Eins/);
+  assert.match(h, /class="lb-item lb-aktiv"[^>]*>Eins/);
   assert.doesNotMatch(h, /class="lb-item lb-kopie"/);
 });
 
@@ -47,8 +47,10 @@ test('Bericht und Bild: Meldung wird Knopf, Beitrag steht versteckt im Panel', (
   assert.match(h, /<article class="lb-bericht" data-id="1" data-bis="2026-12-20" hidden>/);
   assert.match(h, /lb-mit-bild" data-id="2"[^>]* hidden>\s*<div class="lb-bild"><img src="\/medien\/bilder\/a\.jpg" alt="Zwei"/);
   assert.match(h, /Mehr dazu →/);
-  assert.match(h, /<span class="lb-item">Drei/);
+  assert.match(h, /data-news="3"[^>]*>Drei/);
+  assert.match(h, /data-id="3" hidden>[\s\S]*noch keinen ausführlichen Bericht/);
   assert.match(h, /class="lb-wahl"/);
-  const ohne = laufband({ ...ctx, einst: { laufband: { meldungen: [{ text: 'Drei' }] } } });
+  const ohne = laufband({ ...ctx, einst: { laufband: { meldungen: [{ text: 'Drei', link: 'training.html' }] } } });
   assert.doesNotMatch(ohne, /id="lb-panel"|class="lb-auf"/);
+  assert.match(ohne, /<a class="lb-item" href="training\.html"/);
 });
