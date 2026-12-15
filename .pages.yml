@@ -286,7 +286,7 @@ content:
                 - { value: "6", label: "6 Sekunden" }
                 - { value: "8", label: "8 Sekunden" }
                 - { value: "10", label: "10 Sekunden" }
-          - { name: titel, label: "Wort vor den Meldungen", type: string, description: "Steht links im Balken. Leer = „News“." }
+          - { name: titel, label: "Wort im gelben Feld (links im Balken)", type: string, description: "Zum Beispiel „News“, „Aktuelles“ oder „Satire“. Leer = „News“." }
           - name: meldungen
             label: "Meldungen"
             type: object

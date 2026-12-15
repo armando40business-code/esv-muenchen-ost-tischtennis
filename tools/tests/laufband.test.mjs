@@ -34,7 +34,7 @@ test('HTML: Titel, Link, Kopie für die Schleife; nichts ohne Meldungen', () => 
 test('Dia-Show: Klasse, Sekunden, erste Meldung sichtbar, keine Kopien', () => {
   const ctx = { heute: '2026-12-13', basisUrl: 'https://x', warn: () => {}, einst: { laufband: { art: 'dia', sekunden: '8', meldungen: [{ text: 'Eins' }, { text: 'Zwei' }] } } };
   const h = laufband(ctx);
-  assert.match(h, /class="laufband lb-dia"[^>]*data-sekunden="8"/);
+  assert.match(h, /class="laufband lb-dia[^"]*"[^>]*data-sekunden="8"/);
   assert.match(h, /class="lb-item lb-aktiv"[^>]*>Eins/);
   assert.doesNotMatch(h, /class="lb-item lb-kopie"/);
 });
