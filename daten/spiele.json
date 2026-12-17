@@ -1,5 +1,5 @@
 {
-  "abgerufen": "2026-12-16T20:41:17.102Z",
+  "abgerufen": "2026-12-17T02:43:38.798Z",
   "quelle": "https://bttv.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/clubMeetings?club=20725",
   "hinweis": "Automatisch erzeugt von tools/spiele-holen.mjs – nicht von Hand bearbeiten.",
   "spiele": [
@@ -34,18 +34,18 @@
       "datum": "2027-01-14",
       "zeit": "20:00",
       "verlegt": false,
-      "liga": "BL E",
-      "heim": "ESV München-Ost IV",
-      "gast": "TSV Steinhöring 1950",
+      "liga": "BKB E",
+      "heim": "ESV München-Ost VI",
+      "gast": "TSV Grünwald II",
       "ergebnis": ""
     },
     {
       "datum": "2027-01-14",
       "zeit": "20:00",
       "verlegt": false,
-      "liga": "BKB E",
-      "heim": "ESV München-Ost VI",
-      "gast": "TSV Grünwald II",
+      "liga": "BL E",
+      "heim": "ESV München-Ost IV",
+      "gast": "TSV Steinhöring 1950",
       "ergebnis": ""
     },
     {
@@ -142,18 +142,18 @@
       "datum": "2027-01-23",
       "zeit": "15:30",
       "verlegt": false,
-      "liga": "BOL E",
+      "liga": "BOL D",
       "heim": "ESV München-Ost",
-      "gast": "ESV München-Ost II",
+      "gast": "FC Bayern München IV",
       "ergebnis": ""
     },
     {
       "datum": "2027-01-23",
       "zeit": "15:30",
       "verlegt": false,
-      "liga": "BOL D",
+      "liga": "BOL E",
       "heim": "ESV München-Ost",
-      "gast": "FC Bayern München IV",
+      "gast": "ESV München-Ost II",
       "ergebnis": ""
     },
     {
@@ -187,18 +187,18 @@
       "datum": "2027-01-28",
       "zeit": "20:00",
       "verlegt": false,
-      "liga": "BL E",
-      "heim": "ESV München-Ost III",
-      "gast": "FC Bayern München VII",
+      "liga": "BKC E",
+      "heim": "ESV München-Ost IX",
+      "gast": "FC Bayern München X",
       "ergebnis": ""
     },
     {
       "datum": "2027-01-28",
       "zeit": "20:00",
       "verlegt": false,
-      "liga": "BKC E",
-      "heim": "ESV München-Ost IX",
-      "gast": "FC Bayern München X",
+      "liga": "BL E",
+      "heim": "ESV München-Ost III",
+      "gast": "FC Bayern München VII",
       "ergebnis": ""
     },
     {
@@ -286,18 +286,18 @@
       "datum": "2027-02-04",
       "zeit": "20:00",
       "verlegt": false,
-      "liga": "BL E",
-      "heim": "ESV München-Ost III",
-      "gast": "TSV München-Ost II",
+      "liga": "BKC E",
+      "heim": "ESV München-Ost IX",
+      "gast": "SV Putzbrunn III",
       "ergebnis": ""
     },
     {
       "datum": "2027-02-04",
       "zeit": "20:00",
       "verlegt": false,
-      "liga": "BKC E",
-      "heim": "ESV München-Ost IX",
-      "gast": "SV Putzbrunn III",
+      "liga": "BL E",
+      "heim": "ESV München-Ost III",
+      "gast": "TSV München-Ost II",
       "ergebnis": ""
     },
     {
@@ -334,6 +334,24 @@
       "liga": "BOL E",
       "heim": "ESV München-Ost II",
       "gast": "SpVgg Thalkirchen V",
+      "ergebnis": ""
+    },
+    {
+      "datum": "2027-02-15",
+      "zeit": "19:45",
+      "verlegt": false,
+      "liga": "BKC E",
+      "heim": "SVN München III",
+      "gast": "ESV München-Ost VIII",
+      "ergebnis": ""
+    },
+    {
+      "datum": "2027-02-15",
+      "zeit": "20:00",
+      "verlegt": false,
+      "liga": "BKB E",
+      "heim": "ESV München-Ost VII",
+      "gast": "TSV Neubiberg-Ottobrunn",
       "ergebnis": ""
     }
   ]
