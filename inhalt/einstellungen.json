@@ -6,12 +6,10 @@
     "titel": "Satire",
     "meldungen": [
       {
-        "text": "Verlobungsfeier bei Thomas Martin"
+        "text": "Frohe Weihnachten"
       },
       {
-        "text": "Adamenko wird Albanischer Staatsbürger",
-        "bericht": "<p>​Der Name: Michael Adamenko klang selbst für das Amtssystem wie eine Kombination aus einem ukrainischen Vorname und einem geheimen Passwort.<br>​Die neue Identität: Als endlich der Stempel krachte, war er offiziell albanischer Staatsbürger – und fühlte sich sofort verpflichtet, zu jedem Training eine Portion Byrek dabeizuhaben.<br>​Die „Todesdrohung“: Seine Verfolger warteten draußen vor der Tür, bewaffnet mit einem einzigen Ziel: ihn in einem Freundschaftsspiel bei 10:10 mit einem fiesen Schupfball aus dem Konzept zu bringen.<br>​„Man hat mir mit dem Schlimmsten gedroht – also habe ich einfach den Belag gewechselt und den Gegner schwindelig gespielt.“<br>​Am Ende gewann Michael Adamenko natürlich jedes Turnier, trug seinen neuen Pass stolz wie eine Trophäe und bewies: Selbst wenn dir jemand mit dem Untergang droht, hilft am Tischtennistisch immer noch ein sauberer Rückhand-Flip.</p>",
-        "bild": "/medien/bilder/img-20261204-wa0018.jpg"
+        "text": "Verlobungsfeier bei Thomas Martin"
       },
       {
         "text": "Sigi Ludewig nach Verjüngungskur wieder in der \"Ersten\"",
@@ -20,9 +18,6 @@
       },
       {
         "text": "ESV München Ost kauft Grünwalder Stadion"
-      },
-      {
-        "text": "Frohe Weihnachten"
       }
     ]
   },
