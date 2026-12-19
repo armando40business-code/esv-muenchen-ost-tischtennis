@@ -6,16 +6,6 @@
     "titel": "Satire",
     "meldungen": [
       {
-        "text": "Thomas verlobt sich mit Laternenmast",
-        "bericht": "<p>Nach dem Spiel am Grünwalder Stadion in Giesing war Thomas Martin so begeistert von der Standfestigkeit eines Laternenmasts, dass er auf ein Knie ging und seinen blau-weißen Löwen-Schlüsselanhänger als Verlobungsring dranhing: „Bis die Stadtwerke uns scheiden.“ Am nächsten Morgen war der Anhänger zwar weg – aber vor jedem Heimspiel schaut er trotzdem noch vorbei.</p>",
-        "bild": "/medien/bilder/1797614645561.jpg"
-      },
-      {
-        "text": "Sigi Ludewig nach Verjüngungskur wieder in der \"Ersten\"",
-        "bericht": "<p>Mit siebzig Jahren knackten Siggi Ludewigs Knie beim Aufwärmen lauter als der Ball auf der Platte – eigentlich war seine Zeit an den vorderen Tischen längst vorbei. Doch nach drei Wochen Verjüngungskur im Schwarzwald – inklusive Kältekammer, Algen-Shakes und einer seltsamen Schwingungstherapie – kehrte er mit federnden Beinen und blitzschnellen Reflexen zurück.​Beim nächsten Punktspiel der ersten Mannschaft staunten alle: Aus dem gemächlichen Senior war ein Wirbelwind geworden, der selbst die blitzschnellen Topspins der zwanzigjährigen Gegner mühelos blockte und mit frechen Schupfbällen zur Verzweiflung trieb. Im entscheidenden fünften Satz zog Siggi noch einmal das Tempo an, jagte einen Vorhand-Schuss unerreichbar die Linie entlang und holte den Sieg für sein Team.<br>​Seitdem steht der Siebzigjährige wieder fest im Aufgebot der Ersten – mit grauem Haar, aber den Reflexen eines Jungspunds.</p>",
-        "bild": "/medien/bilder/img-20261216-wa0012.jpg"
-      },
-      {
         "text": "ESV München Ost kauft Grünwalder Stadion",
         "bericht": "<p>Es war ein grauer Novembermorgen in Giesing, als vor dem Grünwalder Stadion eine etwas klapprige, aber stolz polierte Limousine hielt. Heraus stieg kein geringerer als Eduardo Silvio Veliz – Spitzname „E.S.V.“, ein geheimnisvoller Milliardär aus Übersee mit einem verdächtig bayerischen Zungenschlag und einer Tischtennistasche, die aussah, als hätte sie schon die Bayernliga gesehen.​Die Stadt München und die Löwen-Verantwortlichen rangen seit Jahren um die Zukunft des Stadions. Sanierung hier, Neubau da, Millionen-Debatten ohne Ende. Eduardo schob sich seine Sonnenbrille zurecht, musterte die Westkurve und sagte nur trocken: „Passt. Nehm ich.“<br>​Im Rathaus traute man seinen Ohren nicht. „Aber Herr Veliz“, stammelte der Kämmerer, „das Stadion ist Kult! Da gehört Leidenschaft dazu, Tradition!“ Eduardo lächelte mild, zog einen goldenen Füllfederhalter hervor und setzte seine Unterschrift unter den Kaufvertrag. „Keine Sorge“, zwinkerte er, „ich bringe Tradition mit. Ab heute heißt das hier nicht mehr nur Grünwalder Stadion – das ist das neue Hauptquartier vom Eduardo Silvio Veliz München-Ost!“</p>",
         "bild": "/medien/bilder/1797608951357.jpg"
@@ -34,6 +24,10 @@
         "text": "5te tritt nicht zum Spiel an",
         "bericht": "<p>Die fünfte Mannschaft stand pünktlich vor der falschen Halle – nur leider drei Kilometer zu weit nördlich. Als sie nach einer Baustellen-Odyssee endlich ankamen, war der Kopf schon müde und der Rhythmus weg. An der Platte lief wenig zusammen, auf Contesten stand am Ende eine klare Niederlage – und im Gruppenchat nur ein einziger Satz: „Immerhin war die Anfahrt spannender als das Spiel.“</p>",
         "bild": "/medien/bilder/1797697325892.jpg"
+      },
+      {
+        "text": "Kantstrasse 24-Das Geheimnis von Milbertshofen",
+        "bericht": "<p>Kantstraße 24: Das Geheimnis von Milbertshofen<br>​Die Nacht über Milbertshofen war still, als sich eine dunkle Limousine nach der anderen im Schritttempo zur Kantstraße 24 schob. Kein Schild, kein roter Teppich – nur eine verschlüsselte SMS hatte in dieser Woche die Runde gemacht: „Samstag, 21 Uhr. Nicht fragen, einfach kommen.“<br>​Von außen wirkte das alte Gebäude unscheinbar. Doch hinter dem schweren Tor explodierte die Nacht: ein beleuchteter Innenhof voller Kerzen, wummernde Bässe und eine Gästeliste, die jedem Event-Veranstalter den Atem geraubt hätte. Ein Oscar-prämierter Regisseur stand im lockeren Gespräch mit einer Starköchin, daneben lachten ein ehemaliger Formel-1-Weltmeister, ein Bundesminister und die gefragteste Pop-Sängerin des Landes. Keine Kameras, keine VIP-Absperrungen.<br>​Gegen Mitternacht verstummte die Musik für einen spannungsgeladenen Moment. Ein greller Scheinwerfer riss die Bühne aus der Dunkelheit – und als der weltberühmte Überraschungs-Act die ersten Töne anstimmte, bebte der ganze Hof.<br>​Im Morgengrauen verschwanden die letzten Gäste wieder im Nebel. Und noch Wochen später flüsterte man in den feinsten Kreisen nur: „Sag bloß, du warst in der Kantstraße 24?“</p>"
       }
     ]
   },
