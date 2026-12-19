@@ -1,5 +1,5 @@
 {
-  "abgerufen": "2026-12-19T12:58:24.785Z",
+  "abgerufen": "2026-12-19T16:19:04.339Z",
   "quelle": "https://bttv.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/clubMeetings?club=20725",
   "hinweis": "Automatisch erzeugt von tools/spiele-holen.mjs – nicht von Hand bearbeiten.",
   "spiele": [
@@ -19,7 +19,7 @@
       "liga": "BKB E",
       "heim": "SVN München II",
       "gast": "ESV München-Ost VII",
-      "ergebnis": ""
+      "ergebnis": "5:5"
     },
     {
       "datum": "2027-01-11",
