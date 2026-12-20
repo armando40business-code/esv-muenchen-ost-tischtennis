@@ -2,7 +2,7 @@
   "laufband": {
     "anzeigen": true,
     "art": "laufend",
-    "sekunden": "8",
+    "sekunden": "4",
     "titel": "News",
     "meldungen": [
       {
