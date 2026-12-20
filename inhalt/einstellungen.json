@@ -2,12 +2,13 @@
   "laufband": {
     "anzeigen": true,
     "art": "laufend",
-    "sekunden": "6",
+    "sekunden": "8",
     "titel": "News",
     "meldungen": [
       {
         "text": "Ein Jahr voller Ballwechsel",
-        "bericht": "<p>Ein Jahr voller Ballwechsel, Teamgeist und Leidenschaft liegt hinter uns – und beim ESV München-Ost zeigt sich einmal mehr, wie viel Herzblut im Tischtennis steckt. Ob im Punktspielbetrieb, beim schweißtreibenden Training oder bei den geselligen Momenten neben der Platte: Hier zählen Präzision, Fairness und vor allem der Zusammenhalt.<br>​Zum Jahresabschluss sagen wir Danke für jedes spannende Match, jede faire Geste und die tolle Gemeinschaft im Verein.<br>​Wir wünschen allen Mitgliedern, Familien, Gegnern und Freunden des ESV München-Ost ein fröhliches, entspanntes Weihnachtsfest und einen gesunden, erfolgreichen Start ins neue Jahr – mögen die Bälle wieder sicher über das Netz gehen und die schönsten Punkte noch vor uns liegen!<br>​Falls du den Text noch anpassen möchtest (z. B. für WhatsApp, einen Aushang in der Halle oder den Newsletter), sag gern Bescheid – dann drehe ich noch an Tonfall oder Länge.</p>"
+        "bericht": "<p>Ein Jahr voller Ballwechsel, Teamgeist und Leidenschaft liegt hinter uns – und beim ESV München-Ost zeigt sich einmal mehr, wie viel Herzblut im Tischtennis steckt. Ob im Punktspielbetrieb, beim schweißtreibenden Training oder bei den geselligen Momenten neben der Platte: Hier zählen Präzision, Fairness und vor allem der Zusammenhalt.<br>​Zum Jahresabschluss sagen wir Danke für jedes spannende Match, jede faire Geste und die tolle Gemeinschaft im Verein.<br>​Wir wünschen allen Mitgliedern, Familien, Gegnern und Freunden des ESV München-Ost ein fröhliches, entspanntes Weihnachtsfest und einen gesunden, erfolgreichen Start ins neue Jahr – mögen die Bälle wieder sicher über das Netz gehen und die schönsten Punkte noch vor uns liegen!<br>​Falls du den Text noch anpassen möchtest (z. B. für WhatsApp, einen Aushang in der Halle oder den Newsletter), sag gern Bescheid – dann drehe ich noch an Tonfall oder Länge.</p>",
+        "bild": "/medien/bilder/1797786219667.jpg"
       }
     ]
   },
