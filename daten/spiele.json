@@ -1,5 +1,5 @@
 {
-  "abgerufen": "2026-12-21T00:07:01.310Z",
+  "abgerufen": "2026-12-21T16:45:27.499Z",
   "quelle": "https://bttv.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/clubMeetings?club=20725",
   "hinweis": "Automatisch erzeugt von tools/spiele-holen.mjs – nicht von Hand bearbeiten.",
   "spiele": [
@@ -169,18 +169,18 @@
       "datum": "2027-01-28",
       "zeit": "20:00",
       "verlegt": false,
-      "liga": "BKC E",
-      "heim": "ESV München-Ost IX",
-      "gast": "FC Bayern München X",
+      "liga": "BL E",
+      "heim": "ESV München-Ost III",
+      "gast": "FC Bayern München VII",
       "ergebnis": ""
     },
     {
       "datum": "2027-01-28",
       "zeit": "20:00",
       "verlegt": false,
-      "liga": "BL E",
-      "heim": "ESV München-Ost III",
-      "gast": "FC Bayern München VII",
+      "liga": "BKC E",
+      "heim": "ESV München-Ost IX",
+      "gast": "FC Bayern München X",
       "ergebnis": ""
     },
     {
@@ -268,18 +268,18 @@
       "datum": "2027-02-04",
       "zeit": "20:00",
       "verlegt": false,
-      "liga": "BKC E",
-      "heim": "ESV München-Ost IX",
-      "gast": "SV Putzbrunn III",
+      "liga": "BKB E",
+      "heim": "ESV München-Ost VI",
+      "gast": "TTC Perlach IV",
       "ergebnis": ""
     },
     {
       "datum": "2027-02-04",
       "zeit": "20:00",
       "verlegt": false,
-      "liga": "BKB E",
-      "heim": "ESV München-Ost VI",
-      "gast": "TTC Perlach IV",
+      "liga": "BKC E",
+      "heim": "ESV München-Ost IX",
+      "gast": "SV Putzbrunn III",
       "ergebnis": ""
     },
     {
