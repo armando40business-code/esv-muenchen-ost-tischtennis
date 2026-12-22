@@ -1,5 +1,5 @@
 {
-  "abgerufen": "2026-12-22T11:33:35.660Z",
+  "abgerufen": "2026-12-22T20:43:44.194Z",
   "quelle": "https://bttv.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/clubMeetings?club=20725",
   "hinweis": "Automatisch erzeugt von tools/spiele-holen.mjs – nicht von Hand bearbeiten.",
   "spiele": [
@@ -268,18 +268,18 @@
       "datum": "2027-02-04",
       "zeit": "20:00",
       "verlegt": false,
-      "liga": "BKB E",
-      "heim": "ESV München-Ost VI",
-      "gast": "TTC Perlach IV",
+      "liga": "BL E",
+      "heim": "ESV München-Ost III",
+      "gast": "TSV München-Ost II",
       "ergebnis": ""
     },
     {
       "datum": "2027-02-04",
       "zeit": "20:00",
       "verlegt": false,
-      "liga": "BL E",
-      "heim": "ESV München-Ost III",
-      "gast": "TSV München-Ost II",
+      "liga": "BKB E",
+      "heim": "ESV München-Ost VI",
+      "gast": "TTC Perlach IV",
       "ergebnis": ""
     },
     {
